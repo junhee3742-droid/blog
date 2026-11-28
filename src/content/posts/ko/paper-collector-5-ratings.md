@@ -1,8 +1,9 @@
 ---
+translationKey: ''
 title: '[논문 수집기 만들기 ⑤] 별점을 매기면 똑똑해진다'
 subtitle: '내 취향을 배우는 논문 추천: 별점 피드백 루프와 저널클럽 페이지'
-description: '저널클럽 페이지에서 논문에 별점을 매기면 다음 주 논문 선정에 반영되는 피드백 구조와, 이 수집기를 쓰며 느낀 점을 정리했어요.'
-date: 2026-11-06
+description: 저널클럽 페이지에서 논문에 별점을 매기면 다음 주 논문 선정에 반영되는 피드백 구조와, 이 수집기를 쓰며 느낀 점을 정리했어요.
+date: 2026-11-30
 lang: ko
 category: projects
 tags:
@@ -11,7 +12,7 @@ tags:
   - 저널클럽
   - 대학원생
   - AI활용
-draft: true
+draft: false
 cover: /images/posts/paper-collector-5-ratings-cover.jpg
 coverAlt: 뉴로니가 노트북에서 별점을 매기면 별들이 날아가 로봇이 더 좋은 논문을 고르는 그림
 ---
