@@ -1,8 +1,9 @@
 ---
+translationKey: ''
 title: '[논문 수집기 만들기 ③] AI가 논문을 지어내지 않게'
 subtitle: 'AI 논문 요약의 환각(hallucination) 막는 규칙: 초록에 있는 사실만, 원문 함께 저장'
-description: 'AI에게 논문 요약을 맡길 때 없는 내용을 지어내는 환각을 막기 위해 정한 규칙들과, 요약을 직접 검증하는 방법을 정리했어요.'
-date: 2026-11-06
+description: AI에게 논문 요약을 맡길 때 없는 내용을 지어내는 환각을 막기 위해 정한 규칙들과, 요약을 직접 검증하는 방법을 정리했어요.
+date: 2026-11-28
 lang: ko
 category: projects
 tags:
@@ -11,7 +12,7 @@ tags:
   - 저널클럽
   - 대학원생
   - AI활용
-draft: true
+draft: false
 cover: /images/posts/paper-collector-3-hallucination-cover.jpg
 coverAlt: 뉴로니가 돋보기로 요약과 논문 원문을 비교하고, 로봇이 요약의 잘못된 줄을 지우는 그림
 ---
