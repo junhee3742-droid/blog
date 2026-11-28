@@ -1,6 +1,6 @@
 ---
 translationKey: ''
-title: '[블로그 직접 만들기 ⑥] 우리 집 주소가 생겼어요!'
+title: '[블로그 직접 만들기 ⑥] Cloudflare Pages 이전과 개인 도메인 연결하기'
 subtitle: 도메인 구매부터 구글 서치 콘솔, 네이버 서치어드바이저 등록까지
 description: 애드센스를 위해 Cloudflare에서 도메인(vibelabnotes.com)을 사고 블로그에 연결한 과정, 구글·네이버 검색에 블로그를 등록한 방법을 정리했어요.
 date: 2026-11-01
