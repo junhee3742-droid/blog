@@ -32,7 +32,17 @@ collections:
       editable: [create]
       hint: 글 주소가 돼요. 영어 소문자와 하이픈(-)으로 적어 주세요. 예) paper-collector
       pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', '영어 소문자, 숫자, 하이픈(-)만 쓸 수 있어요']
-    summary: '{{date}} · {{title}}'
+    summary: "{{draft | ternary('[임시저장]', '[발행]')}} {{title}} · {{date | date('YYYY-MM-DD')}}"
+    view_filters:
+      - label: "임시저장만 보기"
+        field: draft
+        pattern: true
+      - label: "발행된 글만 보기"
+        field: draft
+        pattern: false
+    view_groups:
+      - label: "발행 상태별"
+        field: draft
     sortable_fields: [date, title]
     fields:
       - { name: title, label: 제목, widget: string }
@@ -72,7 +82,17 @@ collections:
       editable: [create]
       hint: Lowercase letters, numbers and hyphens only. e.g. paper-collector
       pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Lowercase letters, numbers and hyphens only']
-    summary: '{{date}} · {{title}}'
+    summary: "{{draft | ternary('[Draft]', '[Published]')}} {{title}} · {{date | date('YYYY-MM-DD')}}"
+    view_filters:
+      - label: "Drafts only"
+        field: draft
+        pattern: true
+      - label: "Published only"
+        field: draft
+        pattern: false
+    view_groups:
+      - label: "Status"
+        field: draft
     sortable_fields: [date, title]
     fields:
       - { name: title, label: Title, widget: string }
