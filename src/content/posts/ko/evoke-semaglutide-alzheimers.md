@@ -3,7 +3,7 @@ translationKey: ''
 title: '[임상시험 소식] 비만약 세마글루타이드, 알츠하이머 임상 3상은 왜 넘지 못했을까?'
 subtitle: ''
 description: 전 세계가 주목했던 경구 세마글루타이드의 알츠하이머 임상 3상(EVOKE·EVOKE+) 결과를 논문 수치와 함께 짚어보고, 바이오마커 변화와 임상 결과 사이의 간극을 신경과학 시선으로 풀어봅니다.
-date: 2026-11-29
+date: 2026-12-08
 lang: ko
 category: science
 tags:
@@ -13,7 +13,7 @@ tags:
   - 임상시험
   - 신경과학
   - 바이오마커
-draft: true
+draft: false
 cover: /images/posts/evoke-semaglutide-cover-text.jpg
 coverAlt: 모눈종이 랩노트 위에서 돋보기를 들고 뇌와 알약 아이콘을 관찰하는 뉴로니 일러스트
 ---
