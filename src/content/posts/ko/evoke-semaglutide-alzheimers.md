@@ -14,7 +14,7 @@ tags:
   - 신경과학
   - 바이오마커
 draft: true
-cover: /images/posts/evoke-semaglutide-cover.jpg
+cover: /images/posts/evoke-semaglutide-cover-text.jpg
 coverAlt: 모눈종이 랩노트 위에서 돋보기를 들고 뇌와 알약 아이콘을 관찰하는 뉴로니 일러스트
 ---
 
