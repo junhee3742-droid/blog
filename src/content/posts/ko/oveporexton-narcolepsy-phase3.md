@@ -1,5 +1,5 @@
 ---
-translationKey: ''
+translationKey: oveporexton-narcolepsy-phase3
 title: '[임상시험 소식] 기면증 신약 오베포렉스톤(Oveporexton), NEJM 임상 3상 결과와 오렉신 원리 총정리'
 subtitle: ''
 description: 기면증 1형의 근본 원인인 오렉신 결핍을 직접 겨냥한 경구용 신약 오베포렉스톤(TAK-861)의 NEJM 글로벌 임상 3상 두 건(First Light, Radiant Light) 핵심 수치와 부작용, 연구자 시점의 한계까지 정리했어요.
@@ -18,7 +18,7 @@ cover: /images/posts/cover_oveporexton.jpg
 coverAlt: ''
 ---
 
-![뉴로니 인사](/stickers/mascot.svg)
+![뉴로니 인사](/stickers/happy.svg)
 
 기면증이라고 하면 보통 “낮에 갑자기 잠드는 병” 정도로만 떠올리기 쉬워요. 하지만 실제 **기면증 1형**(Narcolepsy type 1, NT1) 환자분들의 일상은 훨씬 복잡해요. 참을 수 없는 주간 과다졸림증은 물론이고, 크게 웃거나 놀랄 때 갑자기 무릎이나 턱에 힘이 풀려 주저앉는 **탈력발작**(cataplexy), 밤잠이 자꾸 깨는 야간 수면 분절, 잠들거나 깰 때 찾아오는 환각과 수면마비(가위눌림)까지 한꺼번에 겪거든요.
 

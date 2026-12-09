@@ -14,6 +14,7 @@ tags:
 draft: false
 cover: /images/posts/nobel-2026-medicine-cover.jpg
 coverAlt: 녹조류가 비춘 파란 빛을 받고 환하게 켜진 뉴로니
+translationKey: nobel-2026-medicine-optogenetics
 ---
 
 2026년 노벨 생리의학상이 발표됐어요. 주인공은 **광유전학**(optogenetics), 빛으로 신경세포를 켜고 끄는 기술이에요.

@@ -1,5 +1,5 @@
 ---
-translationKey: ''
+translationKey: microglia-aging-science-nature
 title: '[저널클럽] 50대부터 뇌 면역세포가 바뀐다? Nature·Science가 뒤집은 뇌 노화의 정설'
 subtitle: ''
 description: 2026년 7월 일주일 간격으로 발표된 Science와 Nature 두 논문을 함께 뜯어보며, 노화 과정에서 골수 유래 면역세포가 인간 뇌의 미세아교세포를 대체하는 메커니즘과 알츠하이머병의 역설을 저널클럽 시선으로 정리했어요.

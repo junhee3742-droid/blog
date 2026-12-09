@@ -14,6 +14,7 @@ tags:
 draft: false
 cover: /images/posts/nobel-2026-chemistry-cover.jpg
 coverAlt: 거울 앞에서 분자 모형을 들고 있는 뉴로니
+translationKey: nobel-2026-chemistry-chirality
 ---
 
 2026년 노벨 화학상은 조금 철학적인 질문과 이어져 있어요.
