@@ -21,13 +21,69 @@ slug:
   lowercase: true
 
 collections:
-  - name: posts_ko
-    label: 한국어 글
-    label_singular: 한국어 글
+  - name: posts_ko_science
+    label: 과학 · 연구 소식 (한국어)
+    label_singular: 과학 · 연구 소식 글
     folder: /src/content/posts/ko
     extension: md
     format: frontmatter
     create: true
+    filter:
+      field: category
+      value: science
+    slug:
+      editable: [create]
+      hint: 글 주소가 돼요. 영어 소문자와 하이픈(-)으로 적어 주세요. 예) microglia-aging-journal-club
+      pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', '영어 소문자, 숫자, 하이픈(-)만 쓸 수 있어요']
+    summary: "{{draft | ternary('[임시저장]', '[발행]')}} {{title}} · {{date | date('YYYY-MM-DD')}}"
+    view_filters:
+      - label: "임시저장만 보기"
+        field: draft
+        pattern: true
+      - label: "발행된 글만 보기"
+        field: draft
+        pattern: false
+    view_groups:
+      - label: "발행 상태별"
+        field: draft
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: 제목, widget: string }
+      - { name: subtitle, label: 부제 (제목 아래 한 줄, 검색어를 넣으면 좋아요), widget: string, required: false }
+      - { name: description, label: 요약 (목록과 검색 결과에 보여요), widget: text }
+      - name: date
+        label: 날짜
+        widget: datetime
+        format: YYYY-MM-DD
+        time_format: false
+      - name: lang
+        label: 언어
+        widget: hidden
+        default: ko
+      - name: category
+        label: 분야
+        widget: select
+        options:
+          - { label: 과학 · 연구 소식, value: science }
+          - { label: 개발 · 부업, value: projects }
+        default: science
+      - { name: tags, label: 태그, widget: list, required: false, default: [] }
+      - { name: draft, label: 임시저장 (켜 두면 블로그에 안 보여요), widget: boolean, default: false, required: false }
+      - { name: cover, label: 대표 이미지, widget: image, required: false }
+      - { name: coverAlt, label: 대표 이미지 설명, widget: string, required: false }
+      - { name: translationKey, label: 번역연결 키 (한/영 두 글에 같은 값), widget: string, required: false }
+      - { name: body, label: 본문, widget: markdown }
+
+  - name: posts_ko_projects
+    label: 개발 · 부업 (한국어)
+    label_singular: 개발 · 부업 글
+    folder: /src/content/posts/ko
+    extension: md
+    format: frontmatter
+    create: true
+    filter:
+      field: category
+      value: projects
     slug:
       editable: [create]
       hint: 글 주소가 돼요. 영어 소문자와 하이픈(-)으로 적어 주세요. 예) paper-collector
@@ -68,16 +124,72 @@ collections:
       - { name: draft, label: 임시저장 (켜 두면 블로그에 안 보여요), widget: boolean, default: false, required: false }
       - { name: cover, label: 대표 이미지, widget: image, required: false }
       - { name: coverAlt, label: 대표 이미지 설명, widget: string, required: false }
-      - { name: translationKey, label: 번역 연결 키 (한/영 두 글에 같은 값), widget: string, required: false }
+      - { name: translationKey, label: 번역연결 키 (한/영 두 글에 같은 값), widget: string, required: false }
       - { name: body, label: 본문, widget: markdown }
 
-  - name: posts_en
-    label: 영어 글 (English)
-    label_singular: 영어 글
+  - name: posts_en_science
+    label: Science & Research (EN)
+    label_singular: Science & Research Post
     folder: /src/content/posts/en
     extension: md
     format: frontmatter
     create: true
+    filter:
+      field: category
+      value: science
+    slug:
+      editable: [create]
+      hint: Lowercase letters, numbers and hyphens only. e.g. microglia-aging-journal-club
+      pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', 'Lowercase letters, numbers and hyphens only']
+    summary: "{{draft | ternary('[Draft]', '[Published]')}} {{title}} · {{date | date('YYYY-MM-DD')}}"
+    view_filters:
+      - label: "Drafts only"
+        field: draft
+        pattern: true
+      - label: "Published only"
+        field: draft
+        pattern: false
+    view_groups:
+      - label: "Status"
+        field: draft
+    sortable_fields: [date, title]
+    fields:
+      - { name: title, label: Title, widget: string }
+      - { name: subtitle, label: Subtitle, widget: string, required: false }
+      - { name: description, label: Summary, widget: text }
+      - name: date
+        label: Date
+        widget: datetime
+        format: YYYY-MM-DD
+        time_format: false
+      - name: lang
+        label: Language
+        widget: hidden
+        default: en
+      - name: category
+        label: Category
+        widget: select
+        options:
+          - { label: Science & Research, value: science }
+          - { label: Projects, value: projects }
+        default: science
+      - { name: tags, label: Tags, widget: list, required: false, default: [] }
+      - { name: draft, label: Draft (hidden from the blog), widget: boolean, default: false, required: false }
+      - { name: cover, label: Cover image, widget: image, required: false }
+      - { name: coverAlt, label: Cover image description, widget: string, required: false }
+      - { name: translationKey, label: Translation key (same value on ko and en posts), widget: string, required: false }
+      - { name: body, label: Body, widget: markdown }
+
+  - name: posts_en_projects
+    label: Projects (EN)
+    label_singular: Project Post
+    folder: /src/content/posts/en
+    extension: md
+    format: frontmatter
+    create: true
+    filter:
+      field: category
+      value: projects
     slug:
       editable: [create]
       hint: Lowercase letters, numbers and hyphens only. e.g. paper-collector
