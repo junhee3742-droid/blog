@@ -1,0 +1,128 @@
+---
+import Base from '../../layouts/Base.astro';
+import { LANGS, type Lang } from '../../config';
+import { UI, otherLang } from '../../i18n';
+
+export function getStaticPaths() {
+  return LANGS.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+---
+
+<Base lang={lang} title={UI[lang].privacy} alternateUrl={`/${otherLang(lang)}/privacy/`}>
+  <section class="intro prose">
+    <h1>{UI[lang].privacy}</h1>
+    {
+      lang === 'ko' ? (
+        <>
+          <p>
+            <strong>Vibe Lab Notes</strong>(https://vibelabnotes.com, 이하 '본 블로그')는 방문자의 개인정보를 소중히 여기며
+            관련 법령을 준수합니다. 본 방침은 블로그 이용 과정에서 수집될 수 있는 정보와 그 처리 방법을 안내합니다.
+          </p>
+
+          <h2>1. 수집하는 정보 및 이용 목적</h2>
+          <p>
+            본 블로그는 별도의 회원가입 없이 이용할 수 있으며, 서비스 운영 및 품질 개선을 위해 아래와 같은 비식별 방문 통계
+            정보를 수집할 수 있습니다.
+          </p>
+          <ul>
+            <li>
+              <strong>Cloudflare Web Analytics</strong>: 페이지뷰, 방문 경로(Referrer), 국가, 기기·브라우저 유형 등 집계된
+              통계 정보 (개인 식별용 쿠키를 사용하지 않음)
+            </li>
+            <li>
+              <strong>자체 방문 기록(/api/visit)</strong>: 페이지 조회 통계 집계를 위한 최소한의 접속 정보
+            </li>
+            <li>
+              <strong>댓글 및 문의</strong>: 방문자가 직접 댓글을 남기거나 이메일로 문의할 경우, 소통 및 답변 목적으로만
+              사용합니다.
+            </li>
+          </ul>
+
+          <h2>2. 광고 서비스 및 쿠키(Cookie) 안내</h2>
+          <p>본 블로그는 Google AdSense 등 제3자 광고 서비스를 게재할 수 있습니다.</p>
+          <ul>
+            <li>
+              Google을 포함한 제3자 광고 사업자는 방문자의 이전 방문 기록을 바탕으로 맞춤형 광고를 제공하기 위해
+              쿠키(Cookie)를 사용할 수 있습니다.
+            </li>
+            <li>
+              방문자는 <a href="https://www.google.com/settings/ads" rel="noopener noreferrer" target="_blank">Google 광고 설정</a>에서
+              맞춤형 광고를 해제하거나, 브라우저 설정을 통해 쿠키 저장을 거부할 수 있습니다.
+            </li>
+          </ul>
+
+          <h2>3. 개인정보의 제3자 제공 및 보유 기간</h2>
+          <p>
+            본 블로그는 법령에 따른 경우를 제외하고 방문자의 개인정보를 외부에 판매하거나 무단으로 제공하지 않습니다.
+            이메일 문의 등을 통해 전달된 정보는 목적 달성 후 지체 없이 파기합니다.
+          </p>
+
+          <h2>4. 문의처</h2>
+          <p>
+            개인정보 처리와 관련한 문의나 요청 사항은 아래 이메일로 연락해 주세요.
+            <br />
+            운영자 이메일: <a href="mailto:vibelabnotes@gmail.com">vibelabnotes@gmail.com</a>
+          </p>
+
+          <p>시행일자: 2026년 12월 9일</p>
+        </>
+      ) : (
+        <>
+          <p>
+            <strong>Vibe Lab Notes</strong> (https://vibelabnotes.com) respects your privacy. This policy explains what
+            information may be collected when you visit this blog and how it is used.
+          </p>
+
+          <h2>1. Information We Collect</h2>
+          <p>
+            No account or sign-in is required to read this blog. To operate and improve the site, we collect limited,
+            aggregated analytics data:
+          </p>
+          <ul>
+            <li>
+              <strong>Cloudflare Web Analytics</strong>: aggregated page views, referrers, countries, and device/browser
+              types (privacy-first analytics without tracking cookies).
+            </li>
+            <li>
+              <strong>Visit counter (/api/visit)</strong>: minimal request metadata used only to count page visits.
+            </li>
+            <li>
+              <strong>Comments &amp; Contact</strong>: if you leave a comment or email us directly, the information is used
+              solely to display your comment or respond to your inquiry.
+            </li>
+          </ul>
+
+          <h2>2. Advertising &amp; Cookies</h2>
+          <p>This site may display third-party advertisements such as Google AdSense.</p>
+          <ul>
+            <li>
+              Third-party vendors, including Google, may use cookies to serve ads based on a visitor's prior visits to this
+              website or other websites.
+            </li>
+            <li>
+              You may opt out of personalized advertising by visiting{' '}
+              <a href="https://www.google.com/settings/ads" rel="noopener noreferrer" target="_blank">Google Ads Settings</a>,
+              or disable cookies in your browser settings.
+            </li>
+          </ul>
+
+          <h2>3. Third-Party Sharing &amp; Retention</h2>
+          <p>
+            We do not sell or share personal information with third parties except as required by law. Emails sent to us are
+            deleted once the inquiry has been resolved.
+          </p>
+
+          <h2>4. Contact</h2>
+          <p>
+            For any privacy-related questions, please email{' '}
+            <a href="mailto:vibelabnotes@gmail.com">vibelabnotes@gmail.com</a>.
+          </p>
+
+          <p>Effective date: December 9, 2026</p>
+        </>
+      )
+    }
+  </section>
+</Base>
