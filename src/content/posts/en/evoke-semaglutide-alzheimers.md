@@ -13,7 +13,7 @@ tags:
   - neuroscience
   - biomarkers
 draft: true
-cover: /images/posts/evoke-semaglutide-cover-text.jpg
+cover: /images/posts/evoke-semaglutide-cover.jpg
 coverAlt: "Neuroni holding a magnifying glass over a brain and pill icon on a lab-notebook grid"
 translationKey: evoke-semaglutide-alzheimers
 ---
