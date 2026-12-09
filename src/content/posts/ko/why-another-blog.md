@@ -1,8 +1,9 @@
 ---
+translationKey: ''
 title: '[블로그 직접 만들기 ⑦] 블로그가 있는데 또 만들었다고?'
 subtitle: 블로그 주제 나누는 기준, 티스토리·벨로그·직접 만들기 비교
 description: 건강정보 티스토리 블로그가 있는데 왜 블로그를 하나 더 만들었는지, 주제를 세 블로그로 나눈 기준과 플랫폼을 고른 과정을 정리했어요.
-date: 2026-11-03
+date: 2026-12-09
 lang: ko
 category: projects
 tags:
@@ -11,7 +12,7 @@ tags:
   - 블로그직접만들기
   - 티스토리
   - 벨로그
-draft: true
+draft: false
 cover: /images/posts/why-another-blog-cover.jpg
 coverAlt: 갈림길에서 뉴로니가 건강·주식·연구 노트 세 집 중 연구 노트 쪽을 가리키는 그림
 ---
