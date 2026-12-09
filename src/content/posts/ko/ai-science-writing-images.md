@@ -1,8 +1,9 @@
 ---
+translationKey: ''
 title: '[블로그 직접 만들기 ⑧] AI와 과학 글 쓰고, 그림까지 넣기'
 subtitle: Claude로 초안 쓰고 제미나이 Gem으로 블로그 그림 만드는 글쓰기 흐름
 description: 노벨상 글을 AI와 함께 쓴 과정과, 제미나이 Gem으로 마스코트가 나오는 블로그 그림을 만드는 방법, 노트 번호를 카테고리별로 나눈 이야기를 정리했어요.
-date: 2026-11-03
+date: 2026-12-10
 lang: ko
 category: projects
 tags:
@@ -11,7 +12,7 @@ tags:
   - 블로그직접만들기
   - AI글쓰기
   - 제미나이
-draft: true
+draft: false
 cover: /images/posts/ai-science-writing-images-cover.jpg
 coverAlt: 뉴로니가 돋보기로 논문을 확인하고, AI 도우미들이 초안을 건네고 뉴로니 그림을 그리는 그림
 ---
