@@ -1,8 +1,9 @@
 ---
+translationKey: ''
 title: '[블로그 직접 만들기 ⑨] 자는 동안 글이 올라가요'
 subtitle: 직접 만든 블로그에 예약 발행 기능 붙이기 (GitHub Actions + Cloudflare 배포 훅)
 description: 직접 만든 정적 블로그에 예약 발행 기능을 붙인 과정이에요. 날짜가 지난 글만 보이게 하고, GitHub Actions로 매시간 다시 빌드하는 방법을 쉽게 정리했어요.
-date: 2026-11-03
+date: 2026-12-11
 lang: ko
 category: projects
 tags:
@@ -11,7 +12,7 @@ tags:
   - 블로그직접만들기
   - 예약발행
   - GitHubActions
-draft: true
+draft: false
 cover: /images/posts/scheduled-publishing-cover.jpg
 coverAlt: 뉴로니가 달 아래에서 자는 동안 로봇이 새 글을 집 모양 웹사이트에 넣는 그림
 ---
