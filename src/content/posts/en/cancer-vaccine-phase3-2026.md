@@ -22,7 +22,7 @@ In August 2026, oncology reached a major milestone when Moderna and MSD (Merck i
 
 ![Surprised](/stickers/surprised.svg)
 
-It is the first time a bespoke neoantigen vaccine, custom-built for each individual patient, has succeeded in Phase 3. Even with positive efficacy data in hand, overall survival follow-up is still ongoing and the therapy is not yet approved. Let's separate what is now confirmed from what remains open.
+It is the first time a bespoke neoantigen vaccine, custom-built for each individual patient, has succeeded in Phase 3. Even with positive efficacy data in hand, overall survival follow-up is still ongoing, and the companies are engaging with regulators with a target U.S. FDA submission by year-end 2026. Let's separate what is now confirmed from what remains open.
 
 ## First: what is a cancer vaccine?
 
@@ -58,9 +58,9 @@ In plain terms, adding the personalized mRNA vaccine to standard post-surgery **
 
 The side-effect profile matched expectations for an immune-stimulating mRNA vaccine:
 
-- **Grade 3 or higher adverse events:** **23.6%** (combination) vs. **20.3%** (Keytruda + placebo).
+- **Grade 3 or higher adverse events:** **23.6%** (combination) vs. **20.3%** (Keytruda + placebo) overall; Grade 3–5 treatment-related AEs were **14.2%** vs. **13.4%**.
 - **Common vaccine-related reactions:** Fever/pyrexia (**52.2%** vs. 8.2%), injection-site pain (**51.0%** vs. 9.5%), and fatigue (**38.5%** vs. 29.7%).
-- **Discontinuation of both drugs due to adverse events:** Low and similar between arms (**6.5%** vs. **5.3%**).
+- **Discontinuation due to adverse events:** Discontinuation of any study drug occurred in **16.6%** vs. **9.5%** (14.0% vs. 8.7% for treatment-related AEs), while discontinuation of both agents occurred in **6.5%** vs. **5.3%**.
 
 ### Why this matters
 
@@ -76,7 +76,7 @@ The side-effect profile matched expectations for an immune-stimulating mRNA vacc
 Even after the ESMO 2026 readout, several important questions remain:
 
 - **Overall survival (OS) is still immature:** At a median follow-up of 24.6 months, OS trended favorably (HR = 0.77) but did not reach statistical significance (*p* = 0.33). Longer follow-up is needed to confirm whether the vaccine extends overall lifespan.
-- **Not yet approved:** Regulatory review and approval are still pending.
+- **Not yet submitted for approval:** The vaccine is not yet under formal regulatory review; Moderna and MSD are engaging with regulators and targeting a U.S. FDA submission by year-end 2026.
 - **Real-world logistics and cost:** Manufacturing turnaround times at global scale and final pricing will determine how broadly patients can access individualized vaccines.
 
 ## What came before: Phase 2b KEYNOTE-942
@@ -127,23 +127,28 @@ However, Provenge required harvesting and processing each patient's own immune c
 ## Summary
 
 1. In INTerpath-001 (ESMO 2026), Moderna and MSD's personalized mRNA cancer vaccine cut melanoma recurrence risk by **42% (HR 0.58, *p* < 0.001)** and distant metastasis risk by **38% (HR 0.62, *p* = 0.002)** when added to Keytruda.
-2. Overall survival remains immature (HR 0.77, *p* = 0.33), and regulatory approval, pricing, and manufacturing turnaround times remain key next steps.
+2. Overall survival remains immature (HR 0.77, *p* = 0.33), and a planned year-end 2026 FDA filing, pricing, and manufacturing turnaround times remain key next steps.
 3. In the same disease, an off-the-shelf vaccine (Cylembio) narrowly missed statistical significance.
-4. Next up to watch are regulatory filings for melanoma and ongoing Phase 3 trials in lung cancer.
+4. Next up to watch are the planned year-end FDA submission for melanoma and ongoing Phase 3 trials in lung cancer.
 
 ![Thumbs up](/stickers/thumbs-up.svg)
 
-> **Disclaimer:** This article summarizes publicly available clinical trial information and is not medical advice. Always consult your physician for treatment decisions.
+> **Disclaimer:** This article summarizes publicly available clinical trial data and peer-reviewed publications for informational purposes only and is not medical advice. Always consult your physician regarding treatment decisions.
 
 ---
 
 ### References
 
-- [ESMO Congress 2026 Presidential Symposium: Phase 3 INTerpath-001 Results – ESMO](https://www.esmo.org/)
+- [First positive phase III trial data for an individualised mRNA-based neoantigen therapy – ESMO (2026-10-24)](https://www.esmo.org/insights-by-esmo/all-news/first-positive-phase-iii-trial-data-for-an-individualised-mrna-based-neoantigen-therapy)
+- [Personalised Cancer Vaccine Plus Immunotherapy Reduces Melanoma Recurrence After Surgery – ESMO Press Release (2026-10-24)](https://www.esmo.org/press-releases/personalised-cancer-vaccine-plus-immunotherapy-reduces-melanoma-recurrence-after-surgery)
+- [Merck and Moderna Will Present Results From Landmark Phase 3 INTerpath-001 Trial at ESMO 2026 – Merck (2026-10-22)](https://www.merck.com/news/merck-and-moderna-will-present-results-from-landmark-phase-3-interpath-001-trial-for-intismeran-autogene-plus-keytruda-pembrolizumab-at-esmo-2026-presidential-symposium/)
+- [IR Insights: Recapping the Phase 3 INTerpath-001 Results – Moderna (2026-10-24)](https://www.modernatx.com/recapping-the-phase-three-interpath-results)
+- [Adjuvant Intismeran Autogene Plus Pembrolizumab Improves RFS and DMFS in Melanoma – OncLive (2026-10-24)](https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma)
+- [INTerpath-001 Data Detail Survival, Subgroup, and Safety Findings in Melanoma – CancerNetwork (2026-10-24)](https://www.cancernetwork.com/view/interpath-001-data-detail-survival-subgroup-and-safety-findings-in-melanoma)
 - [Merck and Moderna Announce Phase 3 INTerpath-001 Trial Met Endpoints of RFS and DMFS – Merck (2026-08-19)](https://www.merck.com/news/merck-and-moderna-announce-phase-3-interpath-001-trial-of-intismeran-autogene-plus-keytruda-met-endpoints-of-recurrence-free-survival-rfs-and-distant-metastasis-free-survival-dmfs-in-patient/)
-- [Recapping Positive Phase 3 Topline Results for Intismeran – Moderna](https://www.modernatx.com/ir-insights-phase-3-intesmeran)
-- [INTerpath-001 Trial Meets Primary and Key Secondary Endpoints – The ASCO Post](https://ascopost.com/news/august-2026/interpath-001-trial-of-mrna-based-individualized-neoantigen-therapy-meets-primary-and-key-secondary-endpoints-in-patients-with-high-risk-resected-melanoma/)
-- [Weber JS et al. KEYNOTE-942, The Lancet 2024;403:632–44](https://doi.org/10.1016/S0140-6736(23)02268-7)
+- [Recapping Positive Phase 3 Topline Results for Intismeran – Moderna (2026-08-19)](https://www.modernatx.com/ir-insights-phase-3-intesmeran)
+- [INTerpath-001 Trial Meets Primary and Key Secondary Endpoints – The ASCO Post (2026-08)](https://ascopost.com/news/august-2026/interpath-001-trial-of-mrna-based-individualized-neoantigen-therapy-meets-primary-and-key-secondary-endpoints-in-patients-with-high-risk-resected-melanoma/)
+- [Weber JS et al. KEYNOTE-942, The Lancet 2024;403:632–44](https://doi.org/10.1016/S0140-6736\(23\)02268-7)
 - [IO Biotech Provides Update Following Pre-BLA Meeting with FDA – IO Biotech (2025-09-29)](https://www.biospace.com/press-releases/io-biotech-provides-update-following-pre-bla-meeting-with-fda)
 - [After Narrow Miss in Phase 3 Study, IO Biotech Ponders Next Steps – AJMC (2025-10-22)](https://www.ajmc.com/view/after-narrow-miss-in-phase-3-study-io-biotech-ponders-next-steps-for-immune-modulatory-off-the-shelf-cancer-vaccine)
 - [Kantoff PW et al. Sipuleucel-T Immunotherapy for Castration-Resistant Prostate Cancer, N Engl J Med 2010;363:411–22](https://doi.org/10.1056/NEJMoa1001294)
