@@ -1,8 +1,9 @@
 ---
-title: "[2026 Nobel Prize in Chemistry] Why Is Life Left-Handed?"
-subtitle: "Henri Kagan, Kenso Soai, mirror-image molecules, and asymmetric synthesis made simple"
-description: "The 2026 Nobel Prize in Chemistry honored Henri Kagan and Kenso Soai for uncovering how chemical reactions amplify tiny imbalances into a single mirror-image molecule. Here is a clear guide to chirality, non-linear effects, and the Soai reaction."
-date: 2026-10-11
+translationKey: nobel-2026-chemistry-chirality
+title: '[2026 Nobel Prize in Chemistry] Why Is Life Left-Handed?'
+subtitle: Henri Kagan, Kenso Soai, mirror-image molecules, and asymmetric synthesis made simple
+description: The 2026 Nobel Prize in Chemistry honored Henri Kagan and Kenso Soai for uncovering how chemical reactions amplify tiny imbalances into a single mirror-image molecule. Here is a clear guide to chirality, non-linear effects, and the Soai reaction.
+date: 2026-12-10
 lang: en
 category: science
 tags:
@@ -11,10 +12,9 @@ tags:
   - chirality
   - asymmetric-synthesis
   - homochirality
-draft: true
+draft: false
 cover: /images/posts/nobel-2026-chemistry-cover.jpg
-coverAlt: "Neuroni holding a molecular model in front of a mirror"
-translationKey: nobel-2026-chemistry-chirality
+coverAlt: Neuroni holding a molecular model in front of a mirror
 ---
 
 The 2026 Nobel Prize in Chemistry connects directly to a surprisingly philosophical question:
