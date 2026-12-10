@@ -1,7 +1,7 @@
 ---
 title: "[Clinical Trial News] Personalized mRNA Cancer Vaccines Finally Clear Phase 3"
-subtitle: "Moderna & MSD's INTerpath-001 melanoma readout, what's still undisclosed, and lessons from a near-miss"
-description: "In August 2026, a personalized mRNA neoantigen cancer vaccine met its primary endpoint in a Phase 3 melanoma trial for the first time. Here is what we know, what remains undisclosed, and how it compares to other cancer vaccine trials."
+subtitle: "Full ESMO 2026 results from Moderna & MSD's INTerpath-001 melanoma trial, remaining unknowns, and lessons from a near-miss"
+description: "Moderna and MSD's personalized mRNA neoantigen cancer vaccine cut melanoma recurrence risk by 42% (HR 0.58) in the Phase 3 INTerpath-001 trial presented at ESMO 2026. Here are the full numbers, safety profile, and what remains to be proven."
 date: 2026-10-12
 lang: en
 category: science
@@ -18,45 +18,54 @@ coverAlt: "Neuroni holding an mRNA vaccine syringe alongside immune cells facing
 translationKey: cancer-vaccine-phase3-2026
 ---
 
-In August 2026, oncology got a headline-making milestone: Moderna and MSD (Merck in the US) announced that their **individualized mRNA cancer vaccine** met its primary endpoint in a Phase 3 melanoma trial.
+In August 2026, oncology reached a major milestone when Moderna and MSD (Merck in the US) announced that their **individualized mRNA cancer vaccine** met its primary endpoint in a Phase 3 melanoma trial. Two months later, at the **ESMO Congress 2026** Presidential Symposium, the full interim dataset was presented.
 
 ![Surprised](/stickers/surprised.svg)
 
-It is the first time a bespoke neoantigen vaccine—custom-built for each individual patient—has succeeded in Phase 3. That said, **detailed numbers haven't been released yet, and the therapy isn't approved anywhere yet.** So let's cleanly separate "what is confirmed" from "what we still don't know."
+It is the first time a bespoke neoantigen vaccine, custom-built for each individual patient, has succeeded in Phase 3. Even with positive efficacy data in hand, overall survival follow-up is still ongoing and the therapy is not yet approved. Let's separate what is now confirmed from what remains open.
 
 ## First: what is a cancer vaccine?
 
-Most people hear "vaccine" and think of **preventive vaccines** given before you get sick, like the HPV vaccine that prevents cervical cancer.
+Most people hear "vaccine" and think of **preventive vaccines** given before illness strikes, such as the HPV vaccine that prevents cervical cancer.
 
-The cancer vaccines making news today are **therapeutic vaccines**: they are given to patients who already have cancer, training the immune system to recognize and attack tumor cells.
+The cancer vaccines making news today are **therapeutic vaccines**. They are given to patients who already have cancer, training the immune system to recognize and attack tumor cells.
 
 At the forefront are **personalized neoantigen vaccines**:
 
-1. **Sequence the tumor:** Cancer cells carry mutations that create abnormal protein fragments—called **neoantigens**—absent from healthy cells.
+1. **Sequence the tumor:** Cancer cells carry mutations that create abnormal protein fragments, called **neoantigens**, absent from healthy cells.
 2. **Design a custom mRNA:** Researchers analyze each patient's tumor sample to identify their unique neoantigens and encode them into mRNA.
-3. **Train the immune system:** Once injected, the mRNA instructs the patient's immune cells to recognize those exact tumor targets and hunt down remaining cancer cells.
+3. **Train the immune system:** Once injected, the mRNA instructs the patient's immune cells to recognize those tumor targets and hunt down remaining cancer cells.
 
 The candidate here, **intismeran autogene**, encodes up to **34 patient-specific neoantigens** in a single custom vaccine.
 
-## Phase 3 readout: INTerpath-001
+## Phase 3 results: INTerpath-001 (ESMO 2026)
 
 | Detail | Description |
 | --- | --- |
 | **Developers** | Moderna · MSD (Merck) |
 | **Population** | Patients with completely resected Stage IIB–IV cutaneous melanoma |
-| **Scale & Design** | 1,137 patients, 2:1 randomized, double-blind |
+| **Scale & Design** | 1,137 patients, 2:1 randomized, double-blind (median follow-up 24.6 months) |
 | **Arms** | Intismeran autogene + Keytruda (pembrolizumab) vs. Keytruda + placebo |
 | **Dosing** | Intismeran every 3 weeks (up to 9 doses) + Keytruda every 6 weeks (up to 9 doses, ~1 year) |
-| **Primary endpoint** | Recurrence-free survival (RFS): time alive without cancer returning |
-| **Result** | Met primary endpoint (RFS) and key secondary endpoint (distant metastasis-free survival, DMFS) at interim analysis |
-| **Announcement** | August 19, 2026 (company press release) |
+| **Primary endpoint (RFS)** | **42% risk reduction** (HR = 0.58; 95% CI 0.45–0.75; *p* < 0.001); 24-month RFS **82.2% vs. 70.0%** |
+| **Key secondary endpoint (DMFS)** | **38% risk reduction** (HR = 0.62; 95% CI 0.45–0.85; *p* = 0.002); 24-month DMFS **88.5% vs. 80.2%** |
+| **Overall survival (OS)** | Immature at interim analysis (HR = 0.77; 95% CI 0.45–1.31; *p* = 0.33); follow-up ongoing |
+| **Data release** | Topline August 19, 2026; full interim results presented at ESMO Congress 2026 (October 2026) |
 
-In plain terms: compared with patients receiving standard post-surgery **Keytruda alone**, patients who also received the personalized mRNA vaccine had a statistically significant reduction in the risk of their cancer returning or spreading to distant organs. The companies reported no new safety signals.
+In plain terms, adding the personalized mRNA vaccine to standard post-surgery **Keytruda** reduced the risk of melanoma returning or death by **42%**, lifting two-year recurrence-free survival by **12.2 percentage points** (82.2% vs. 70.0%). Distant metastasis-free survival also improved significantly (88.5% vs. 80.2% at 24 months), with consistent benefit across lower-risk and higher-risk resected subgroups.
+
+### Safety profile
+
+The side-effect profile matched expectations for an immune-stimulating mRNA vaccine:
+
+- **Grade 3 or higher adverse events:** **23.6%** (combination) vs. **20.3%** (Keytruda + placebo).
+- **Common vaccine-related reactions:** Fever/pyrexia (**52.2%** vs. 8.2%), injection-site pain (**51.0%** vs. 9.5%), and fatigue (**38.5%** vs. 29.7%).
+- **Discontinuation of both drugs due to adverse events:** Low and similar between arms (**6.5%** vs. **5.3%**).
 
 ### Why this matters
 
-- Post-surgery Keytruda is already the **standard of care**; this is the first combination to beat it in Phase 3.
-- It proves for the first time at Phase 3 scale that **manufacturing a different custom vaccine for every single patient can work clinically.**
+- Post-surgery Keytruda is already the **standard of care**. This is the first combination to beat it in Phase 3.
+- It proves at Phase 3 scale that **manufacturing a different custom vaccine for every individual patient can deliver reproducible clinical benefit.**
 
 ![Celebrate](/stickers/celebrate.svg)
 
@@ -64,12 +73,11 @@ In plain terms: compared with patients receiving standard post-surgery **Keytrud
 
 ![Caution](/stickers/caution.svg)
 
-Exciting as this is, several crucial pieces are still missing:
+Even after the ESMO 2026 readout, several important questions remain:
 
-- **No exact numbers yet:** Hazard ratios (HR) and recurrence percentages haven't been disclosed—only the companies' statement that the benefit was "statistically significant and clinically meaningful." Full data are slated for an upcoming medical conference.
-- **Overall survival (OS) isn't mature:** We don't yet know whether the vaccine extends overall lifespan; follow-up is ongoing.
-- **Not yet approved:** As of October 2026, intismeran is not approved in any country. The companies plan to discuss regulatory filings with health authorities.
-- **Practical unknowns:** Detailed adverse-event rates, real-world manufacturing turnaround times, and pricing are still undisclosed.
+- **Overall survival (OS) is still immature:** At a median follow-up of 24.6 months, OS trended favorably (HR = 0.77) but did not reach statistical significance (*p* = 0.33). Longer follow-up is needed to confirm whether the vaccine extends overall lifespan.
+- **Not yet approved:** Regulatory review and approval are still pending.
+- **Real-world logistics and cost:** Manufacturing turnaround times at global scale and final pricing will determine how broadly patients can access individualized vaccines.
 
 ## What came before: Phase 2b KEYNOTE-942
 
@@ -81,7 +89,7 @@ Prior to Phase 3, a 157-patient Phase 2b trial (KEYNOTE-942) was published in *T
 
 ![Thinking](/stickers/thinking.svg)
 
-Notice the nuance: in the initial Phase 2b readout, the 95% confidence interval crossed 1 and the *p*-value sat just above 0.05—strictly speaking, a promising signal rather than definitive proof. INTerpath-001's value is **confirming that signal in 1,137 patients.**
+Notice how consistent the effect size turned out to be. In the initial Phase 2b readout, the 95% confidence interval crossed 1 and the *p*-value sat just above 0.05, making it a promising signal rather than definitive proof. INTerpath-001 replicated almost the exact same hazard ratio (0.58) in 1,137 patients with tight confidence intervals.
 
 ## A cautionary near-miss: Cylembio
 
@@ -93,11 +101,11 @@ Not every cancer vaccine cleared the Phase 3 bar. Danish biotech IO Biotech test
 | **Hazard ratio (HR)** | 0.77 (95% CI 0.58–1.00) | — |
 | ***p*-value** | 0.0558 (prespecified threshold: ≤ 0.045) | — |
 
-On paper, an 8.4-month gap looks striking—yet missing the prespecified statistical threshold (*p* ≤ 0.045) made it an official **Phase 3 failure**. In September 2025, the FDA advised against filing for approval on these data, and the company cut roughly half its workforce.
+On paper, an 8.4-month gap looks striking. Yet missing the prespecified statistical threshold (*p* ≤ 0.045) made it an official **Phase 3 failure**. In September 2025, the FDA advised against filing for approval on these data, and the company cut roughly half its workforce.
 
 ![Tired](/stickers/tired.svg)
 
-It's a stark reminder of the difference between "impressive-looking numbers" and "statistically proven efficacy."
+It is a clear reminder of the difference between impressive-looking numbers and statistically proven efficacy.
 
 ## Ongoing Phase 3 cancer vaccine trials to watch
 
@@ -110,20 +118,18 @@ It's a stark reminder of the difference between "impressive-looking numbers" and
 
 *(Enrollment figures reflect clinical trial registry targets and may evolve as trials progress.)*
 
-## Wait—the very first therapeutic cancer vaccine was approved in 2010
+## The very first therapeutic cancer vaccine was approved in 2010
 
-This isn't the first therapeutic cancer vaccine in history. Back in 2010, the FDA approved **Provenge (sipuleucel-T)** for prostate cancer after a 512-patient Phase 3 trial showed median overall survival of **25.8 vs. 21.7 months** (HR 0.78, *p* = 0.03)—an extra ~4 months.
+This is not the first therapeutic cancer vaccine in history. Back in 2010, the FDA approved **Provenge (sipuleucel-T)** for prostate cancer after a 512-patient Phase 3 trial showed median overall survival of **25.8 vs. 21.7 months** (HR 0.78, *p* = 0.03), an extra ~4 months.
 
-However, Provenge required harvesting and processing each patient's own immune cells and never saw broad adoption. Today's mRNA neoantigen vaccines represent a completely new generation: **sequencing the tumor's genome to custom-design the instructions directly.**
+However, Provenge required harvesting and processing each patient's own immune cells and never saw broad adoption. Today's mRNA neoantigen vaccines represent a new generation that sequences the tumor's genome to custom-design the immune instructions directly.
 
 ## Summary
 
-1. A personalized mRNA cancer vaccine succeeded in Phase 3 for the first time (melanoma, August 2026).
-2. For now we only have a topline press release—full numbers and overall survival data will have to wait for conference presentation.
+1. In INTerpath-001 (ESMO 2026), Moderna and MSD's personalized mRNA cancer vaccine cut melanoma recurrence risk by **42% (HR 0.58, *p* < 0.001)** and distant metastasis risk by **38% (HR 0.62, *p* = 0.002)** when added to Keytruda.
+2. Overall survival remains immature (HR 0.77, *p* = 0.33), and regulatory approval, pricing, and manufacturing turnaround times remain key next steps.
 3. In the same disease, an off-the-shelf vaccine (Cylembio) narrowly missed statistical significance.
-4. Next up to watch: the full INTerpath-001 dataset and ongoing Phase 3 lung cancer trials.
-
-I'll update this post once the detailed conference data come out!
+4. Next up to watch are regulatory filings for melanoma and ongoing Phase 3 trials in lung cancer.
 
 ![Thumbs up](/stickers/thumbs-up.svg)
 
@@ -133,6 +139,7 @@ I'll update this post once the detailed conference data come out!
 
 ### References
 
+- [ESMO Congress 2026 Presidential Symposium: Phase 3 INTerpath-001 Results – ESMO](https://www.esmo.org/)
 - [Merck and Moderna Announce Phase 3 INTerpath-001 Trial Met Endpoints of RFS and DMFS – Merck (2026-08-19)](https://www.merck.com/news/merck-and-moderna-announce-phase-3-interpath-001-trial-of-intismeran-autogene-plus-keytruda-met-endpoints-of-recurrence-free-survival-rfs-and-distant-metastasis-free-survival-dmfs-in-patient/)
 - [Recapping Positive Phase 3 Topline Results for Intismeran – Moderna](https://www.modernatx.com/ir-insights-phase-3-intesmeran)
 - [INTerpath-001 Trial Meets Primary and Key Secondary Endpoints – The ASCO Post](https://ascopost.com/news/august-2026/interpath-001-trial-of-mrna-based-individualized-neoantigen-therapy-meets-primary-and-key-secondary-endpoints-in-patients-with-high-risk-resected-melanoma/)

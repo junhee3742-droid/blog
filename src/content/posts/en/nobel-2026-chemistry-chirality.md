@@ -1,7 +1,7 @@
 ---
 title: "[2026 Nobel Prize in Chemistry] Why Is Life Left-Handed?"
 subtitle: "Henri Kagan, Kenso Soai, mirror-image molecules, and asymmetric synthesis made simple"
-description: "The 2026 Nobel Prize in Chemistry honored Henri Kagan and Kenso Soai for uncovering how chemical reactions amplify tiny imbalances into a single mirror-image molecule. Here is a clear guide to chirality, nonlinear effects, and the Soai reaction."
+description: "The 2026 Nobel Prize in Chemistry honored Henri Kagan and Kenso Soai for uncovering how chemical reactions amplify tiny imbalances into a single mirror-image molecule. Here is a clear guide to chirality, non-linear effects, and the Soai reaction."
 date: 2026-10-11
 lang: en
 category: science
@@ -23,7 +23,7 @@ The 2026 Nobel Prize in Chemistry connects directly to a surprisingly philosophi
 
 ![Thinking](/stickers/thinking.svg)
 
-To see what that means, let's start with who won!
+To see what that means, let's start with who won.
 
 ## Who won the prize?
 
@@ -32,18 +32,18 @@ To see what that means, let's start with who won!
 | Henri B. Kagan (95) | Université Paris-Sud, France |
 | Kenso Soai (76) | Tokyo University of Science, Japan |
 
-The Nobel Committee honored them **"for the discovery of nonlinear effects and autocatalysis in asymmetric organic synthesis."** Sound like a mouthful? Let's unpack it step by step.
+The Nobel Committee honored them **"for the discovery of non-linear effects and autocatalysis in asymmetric organic synthesis."** Sound like a mouthful? Let's unpack it step by step.
 
 ## Molecules have left and right hands, too
 
-Hold your left and right hands up to a mirror: they look identical in reflection, yet no matter how you twist them, you can't superimpose one onto the other. Many molecules come in mirror-image pairs just like that—a property called **chirality** (handedness).
+Hold your left and right hands up to a mirror: they look identical in reflection, yet no matter how you twist them, you cannot superimpose one onto the other. Many molecules come in mirror-image pairs just like that, a property called **chirality** (handedness).
 
 Same atoms, same connectivity, just mirror images. Yet our bodies tell them apart effortlessly:
 
 - **Carvone:** One mirror image smells like **spearmint**, while the other smells like **caraway** (the spice in rye bread).
-- **Medicines:** In the painkiller **ibuprofen**, only one handedness actually relieves pain. For some drugs, one mirror image heals while the other is inactive—or even harmful.
+- **Medicines:** In the painkiller **ibuprofen**, only one handedness actually relieves pain. For some drugs, one mirror image heals while the other is inactive or even harmful.
 
-That's because our receptors and enzymes act like **right-handed gloves**: they fit only one hand properly.
+That is because our receptors and enzymes act like **right-handed gloves**: they fit only one hand properly.
 
 ## Life chooses just one hand
 
@@ -60,9 +60,9 @@ Yet when chemists synthesize these molecules in a standard lab flask, they norma
 
 To selectively make one handedness, chemists use a **catalyst** that is itself single-handed. Common sense assumed a straight-line rule:
 
-> The purer your catalyst, the purer your product—if your catalyst is 70% pure, your product can be at most that pure too.
+> The purer your catalyst, the purer your product. If your catalyst is 70% pure, your product can be at most that pure too.
 
-Henri Kagan proved that assumption wrong. In certain reactions, even an **impure catalyst yielded a product far more skewed toward one hand than expected.** Because output no longer scaled linearly with input, this became known as the **nonlinear effect**.
+Henri Kagan proved that assumption wrong. In certain reactions, even an **impure catalyst yielded a product far more skewed toward one hand than expected.** Because output no longer scaled linearly with input, this became known as the **non-linear effect**.
 
 ![Idea](/stickers/idea.svg)
 
@@ -70,7 +70,7 @@ It was the first clue that a small initial imbalance can be **amplified** during
 
 ## Soai's discovery: a self-growing snowball (1995)
 
-Kenso Soai took that principle even further. He found a reaction in which **the product itself acts as the catalyst that makes more of itself**—a process called **autocatalysis**, now famous as the **Soai reaction**.
+Kenso Soai took that principle even further. He found a reaction in which **the product itself acts as the catalyst that makes more of itself**, a process called **autocatalysis** and now famous as the **Soai reaction**.
 
 Think of rolling a snowball down a hill:
 
@@ -83,20 +83,20 @@ Think of rolling a snowball down a hill:
 
 ![Surprised](/stickers/surprised.svg)
 
-For the first time in a real chemical reaction, a minuscule random tilt amplified itself to nearly 100% purity—something the Nobel Committee noted had previously only been achieved by life itself.
+For the first time in a real chemical reaction, a minuscule random tilt amplified itself to nearly 100% purity. As the Nobel Committee noted, previously only life itself had achieved that.
 
 ## Why does this matter?
 
-1. **The origin of life:** Even a tiny accidental imbalance on early Earth could have snowballed through reactions like this into the homochiral biochemistry we see today—offering what the Nobel Committee called an answer to a century-old mystery.
-2. **Making better medicines:** Efficiently producing just the desired mirror-image molecule is foundational to modern drug development. As the President of the American Chemical Society remarked, many of today's medicines wouldn't be possible without this chemistry.
+1. **The origin of life:** Even a tiny accidental imbalance on early Earth could have snowballed through reactions like this into the homochiral biochemistry we see today, offering what the Nobel Committee called an answer to a century-old mystery.
+2. **Making better medicines:** Efficiently producing just the desired mirror-image molecule is foundational to modern drug development. As the President of the American Chemical Society remarked, many of today's medicines would not be possible without this chemistry.
 
 ## Takeaways
 
 1. Molecules come in left- and right-handed mirror images, and our bodies respond differently to each.
-2. Life uses only one hand (homochirality)—a mystery for more than 100 years.
-3. Kagan showed that small imbalances can be amplified (**nonlinear effects**), and Soai discovered a reaction where a molecule catalyzes its own creation until nearly one hand alone remains (**the Soai reaction**).
+2. Life uses only one hand (homochirality), a mystery for more than 100 years.
+3. Kagan showed that small imbalances can be amplified (**non-linear effects**), and Soai discovered a reaction where a molecule catalyzes its own creation until nearly one hand alone remains (**the Soai reaction**).
 
-From the difference between mint and caraway to the chemical origins of life—chemistry never stops being fascinating.
+From the difference between mint and caraway to the chemical origins of life, chemistry never stops being fascinating.
 
 ![Thumbs up](/stickers/thumbs-up.svg)
 

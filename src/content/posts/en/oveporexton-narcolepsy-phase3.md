@@ -13,8 +13,8 @@ tags:
   - sleep-neuroscience
   - nejm
 draft: true
-cover: /images/posts/cover_oveporexton.jpg
-coverAlt: "Neuroni lab-notebook illustration representing oveporexton and the orexin wakefulness switch"
+cover: /images/posts/cover_oveporexton_en.jpg
+coverAlt: "Neuroni lab-notebook illustration representing oveporexton and the orexin wake switch"
 translationKey: oveporexton-narcolepsy-phase3
 ---
 
@@ -22,7 +22,7 @@ translationKey: oveporexton-narcolepsy-phase3
 
 People often think of narcolepsy as simply "falling asleep suddenly during the day." In reality, daily life with **narcolepsy type 1 (NT1)** is far more complex: overwhelming excessive daytime sleepiness, **cataplexy** (sudden loss of muscle tone triggered by laughter or strong emotion), fragmented nighttime sleep, sleep paralysis, and vivid sleep-related hallucinations all collide at once.
 
-> In September 2026, *The New England Journal of Medicine (NEJM)* published results that could reshape sleep medicine. Rather than merely masking symptoms, **oveporexton (TAK-861)**—an oral drug designed to directly replace the missing **orexin signal** at the root of NT1—passed two global Phase 3 trials (**First Light** and **Radiant Light**) by a wide margin.
+> In September 2026, *The New England Journal of Medicine (NEJM)* published results that could reshape sleep medicine. Rather than merely masking symptoms, **oveporexton (TAK-861)**, an oral drug designed to directly replace the missing **orexin signal** at the root of NT1, passed two global Phase 3 trials (**First Light** and **Radiant Light**) by a wide margin.
 
 Let's unpack how the orexin switch works from a neuroscience perspective, walk through the exact 12-week *NEJM* numbers and side effects, and examine the key caveats before this reaches everyday clinical practice.
 
@@ -30,15 +30,15 @@ Let's unpack how the orexin switch works from a neuroscience perspective, walk t
 
 ## 1. Why existing treatments fell short: the "orexin switch"
 
-Deep in the hypothalamus sits a small cluster of neurons that produce **orexin** (also called hypocretin). Think of orexin neurons as the brain's **master wake–sleep stabilizer**: during the day, they broadcast signals across arousal circuits to keep you alert while keeping REM-sleep muscle paralysis safely locked away (preventing cataplexy).
+Deep in the hypothalamus sits a small cluster of neurons that produce **orexin** (also called hypocretin). Think of orexin neurons as the brain's **master wake-sleep stabilizer**: during the day, they broadcast signals across arousal circuits to keep you alert while keeping REM-sleep muscle paralysis safely locked away (preventing cataplexy).
 
-Narcolepsy type 1 happens when most of these hypothalamic orexin neurons are lost—leaving cerebrospinal fluid (CSF) orexin levels at **≤110 pg/mL** (less than a third of healthy levels).
+Narcolepsy type 1 happens when most of these hypothalamic orexin neurons are lost, leaving cerebrospinal fluid (CSF) orexin levels at **≤110 pg/mL** (less than a third of healthy levels).
 
 ![Idea](/stickers/idea.svg)
 
-Until now, every approved medication was a **symptom-level workaround**: stimulants (like modafinil) or histamine modulators (pitolisant) for daytime alertness, antidepressants for cataplexy, and oxybates for nighttime consolidation—often requiring multi-drug combinations (polypharmacy) that still left residual symptoms.
+Until now, every approved medication was a **symptom-level workaround**: stimulants (like modafinil) or histamine modulators (pitolisant) for daytime alertness, antidepressants for cataplexy, and oxybates for nighttime consolidation. Patients often needed multi-drug combinations (polypharmacy) that still left residual symptoms.
 
-**Oveporexton** takes a fundamentally different route. Even after orexin-producing neurons disappear, downstream **orexin receptor 2 (OX2R)** proteins on target brain circuits remain intact. As an oral selective **OX2R agonist**, oveporexton directly presses that missing OX2R switch—restoring wakefulness and suppressing cataplexy in one mechanism.
+**Oveporexton** takes a fundamentally different route. Even after orexin-producing neurons disappear, downstream **orexin receptor 2 (OX2R)** proteins on target brain circuits remain intact. As an oral selective **OX2R agonist**, oveporexton directly presses that missing OX2R switch, restoring wakefulness and suppressing cataplexy in one mechanism.
 
 | Mechanism | Traditional Therapies | Oveporexton (TAK-861) |
 | --- | --- | --- |
@@ -86,16 +86,16 @@ Putting those numbers into clinical context makes them even more striking:
 
 ![Caution](/stickers/caution.svg)
 
-### Safety profile: class-typical urinary frequency and transient insomnia—no drug-induced liver injury
+### Safety profile: class-typical urinary frequency and transient insomnia, with zero drug-induced liver injury
 Overall adverse events were more frequent on oveporexton (**86–89%**) than placebo (43–54%), though mostly mild to moderate, with discontinuations at just 3–5%:
 
-* **Urinary frequency (53–61%) and urgency (14–18%):** Vs. 3–7% on placebo; typically began within the first two days and resolved within 12 weeks in roughly half of affected patients.
-* **Transient insomnia (53–58%):** Vs. 0–3% on placebo, but generally subsided **within 1 week** without impairing daytime functioning.
+* **Urinary frequency (53–61%) and urgency (14–18%):** Compared with 3–7% on placebo, these typically began within the first two days and resolved within 12 weeks in roughly half of affected patients.
+* **Transient insomnia (53–58%):** Compared with 0–3% on placebo, this generally subsided **within 1 week** without impairing daytime functioning.
 * **Cleared the liver-safety hurdle:** An earlier orexin agonist (TAK-994) was halted due to drug-induced liver injury. In these oveporexton trials, ALT/AST elevations ≥3× ULN occurred in 3–4% (all adjudicated as unrelated to drug), with **zero Hy's law / drug-induced liver injury cases** and no blood-pressure, heart-rate, or weight-gain signals.
 
 ### Four caveats to watch
 1. **Short 12-week window:** NT1 requires lifelong management. Ongoing long-term extension studies must confirm that daily OX2R stimulation does not trigger **receptor desensitization (tolerance)** or delayed safety issues over months to years.
-2. **Functional unblinding:** As the authors themselves note, rapid efficacy plus recognizable side effects (urinary frequency, early insomnia) may have let participants guess their assignment—though matching gains on the objective EEG-based **MWT** help mitigate subjective bias.
+2. **Functional unblinding:** As the authors themselves note, rapid efficacy plus recognizable side effects (urinary frequency, early insomnia) may have let participants guess their assignment, though matching gains on the objective EEG-based **MWT** help mitigate subjective bias.
 3. **Mild NT1 and Narcolepsy Type 2 (NT2):** Both trials enrolled moderate-to-severe NT1 (≥4 cataplexy episodes/week). Separate trials are needed for milder NT1 and orexin-normal **NT2**.
 4. **No head-to-head active comparator:** Because both trials were placebo-controlled, exact superiority over existing standards (oxybates, pitolisant, modafinil) remains indirect.
 
@@ -106,7 +106,7 @@ Overall adverse events were more frequent on oveporexton (**86–89%**) than pla
 ![Thumbs up](/stickers/thumbs-up.svg)
 
 * **Oveporexton (TAK-861)** is an oral selective **OX2R agonist** targeting the core orexin deficiency of narcolepsy type 1.
-* Across two *NEJM* Phase 3 trials (**First Light** and **Radiant Light**), 12 weeks of treatment drove dramatic, statistically robust gains in objective wakefulness (MWT +14.3 to +19.8 min), daytime sleepiness (67–84% reaching normal ESS), and cataplexy (79–89% reduction).
+* Across two *NEJM* Phase 3 trials (**First Light** and **Radiant Light**), 12 weeks of treatment drove large, statistically robust gains in objective wakefulness (MWT +14.3 to +19.8 min), daytime sleepiness (67–84% reaching normal ESS), and cataplexy (79–89% reduction).
 * Urinary frequency (53–61%) and transient early insomnia (53–58%) were common but mostly mild-to-moderate, with **zero drug-induced liver injury cases**.
 * If long-term extension data confirm durable efficacy without tolerance, NT1 care could shift from symptom management to **direct neurotransmitter signal restoration**.
 
@@ -116,5 +116,5 @@ Overall adverse events were more frequent on oveporexton (**86–89%**) than pla
 
 ## References
 
-* Dauvilliers, Y., Mignot, E., Antczak, J., et al. (2026). Oveporexton for Narcolepsy Type 1 — Results from Two Phase 3 Trials. *The New England Journal of Medicine*, 395(12), 1166–1179. https://doi.org/10.1056/NEJMoa2601598
+* Dauvilliers, Y., Mignot, E., Antczak, J., et al. (2026). Oveporexton for Narcolepsy Type 1 – Results from Two Phase 3 Trials. *The New England Journal of Medicine*, 395(12), 1166–1179. https://doi.org/10.1056/NEJMoa2601598
 * ClinicalTrials.gov: First Light Trial (NCT06470828) & Radiant Light Trial (NCT06505031).

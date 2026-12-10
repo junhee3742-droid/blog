@@ -1,6 +1,6 @@
 ---
 title: "[2026 Nobel Prize in Medicine] How a Pond Alga's 'Eye' Transformed Neuroscience"
-subtitle: "A plain-English guide to optogenetics—controlling neurons with flashes of light"
+subtitle: "A plain-English guide to optogenetics and controlling neurons with flashes of light"
 description: "The 2026 Nobel Prize in Physiology or Medicine honored optogenetics, the technique of switching neurons on and off with light. Here is how a light-sensing protein from green algae became neuroscience's most transformative tool."
 date: 2026-10-10
 lang: en
@@ -17,7 +17,7 @@ coverAlt: "Neuroni lighting up under a beam of blue light from green algae"
 translationKey: nobel-2026-medicine-optogenetics
 ---
 
-The 2026 Nobel Prize in Physiology or Medicine has been announced—and the spotlight is on **optogenetics**, the remarkable technique of turning neurons on and off with light.
+The 2026 Nobel Prize in Physiology or Medicine has been announced, and the spotlight is on **optogenetics**, the technique of turning neurons on and off with light.
 
 ![Celebrate](/stickers/celebrate.svg)
 
@@ -31,11 +31,11 @@ As a neuroscience blog, there was no way we could pass this one by. Let's break 
 | Peter Hegemann | Humboldt University of Berlin, Germany |
 | Karl Deisseroth | Stanford University, USA |
 
-The Nobel Committee cited them **"for the discovery of light-gated ion channels and optogenetics."**
+The Nobel Committee cited them **"for their discoveries concerning light-gated ion channels and optogenetics."**
 
 ## First: how does a neuron actually "turn on"?
 
-Picture our mascot, Neuroni. At rest, a neuron spends energy keeping itself coiled like a taut bowstring. When it receives a strong enough stimulus, specialized gates in its membrane (voltage-gated sodium channels) snap open in an instant. Sodium ions rush in from outside, flipping the cell's electrical balance and firing a rapid electrical spike. We call this an **action potential**—essentially flipping Neuroni's switch to "ON."
+Picture our mascot, Neuroni. At rest, a neuron spends energy keeping itself coiled like a taut bowstring. When it receives a strong enough stimulus, specialized gates in its membrane (voltage-gated sodium channels) snap open in an instant. Sodium ions rush in from outside, flipping the cell's electrical balance and firing a rapid electrical spike. We call this an **action potential**, which is essentially flipping Neuroni's switch to "ON."
 
 ## The old bottleneck: you couldn't flip just one cell type
 
@@ -45,9 +45,9 @@ For decades, neuroscientists were stuck with one nagging question:
 
 > "Does this specific neuron actually *cause* this behavior?"
 
-In the past, researchers could mostly **observe**. You could watch which neurons lit up when a mouse felt afraid—but correlation isn't causation.
+In the past, researchers could mostly **observe**. You could watch which neurons lit up when a mouse felt afraid, but correlation is not causation.
 
-You could also stimulate the brain with an electrode, yet electricity spreads indiscriminately to every neighboring cell. Francis Crick, co-discoverer of the DNA double helix, once mused that neuroscience badly needed a way to control just one cell type at a time—and even suggested light, though he admitted the idea sounded "far-fetched."
+You could also stimulate the brain with an electrode, yet electricity spreads indiscriminately to every neighboring cell. Francis Crick, co-discoverer of the DNA double helix, once mused that neuroscience badly needed a way to control just one cell type at a time. He even suggested light, though he admitted the idea sounded "far-fetched."
 
 ## The answer was swimming in a pond
 
@@ -65,7 +65,7 @@ That sparked a bold idea: what if you put this algal channel **into a neuron**? 
 
 ## The birth of optogenetics (2005)
 
-Karl Deisseroth's team made it real. In 2005, they expressed the channelrhodopsin-2 gene in mammalian neurons and pulsed blue light on them—and the neurons fired in lockstep with the light, with **millisecond precision**.
+Karl Deisseroth's team made it real. In 2005, they expressed the channelrhodopsin-2 gene in mammalian neurons and pulsed blue light on them. The neurons fired in lockstep with the light, with **millisecond precision**.
 
 | State | Light Input | Channelrhodopsin-2 (ChR2) | Neuron Activity |
 | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ As the Nobel Committee noted, optogenetics gave researchers a way to map the liv
 There is real promise, though for now optogenetics remains primarily a **research tool**.
 
 - In mouse models of **retinitis pigmentosa** (where light-sensing photoreceptors degenerate), expressing channelrhodopsin in surviving retinal cells has partially restored light responses.
-- Translating optogenetics to human brain disorders, however, still faces major hurdles—including safe, durable gene delivery and getting light deep inside human brain tissue.
+- Translating optogenetics to human brain disorders still faces major hurdles, including safe, durable gene delivery and getting light deep inside human brain tissue.
 
 ## Takeaways
 
@@ -108,7 +108,7 @@ There is real promise, though for now optogenetics remains primarily a **researc
 2. Deisseroth put it into neurons to create **optogenetics**, enabling millisecond-precise control of specific cell types with light.
 3. Neuroscience leaped from passive correlation to direct causal circuit testing.
 
-Curiosity-driven basic research on a tiny pond alga ended up transforming all of neuroscience within two decades. It's hard to think of a better reminder of why foundational science matters.
+Curiosity-driven basic research on a tiny pond alga ended up transforming all of neuroscience within two decades. It is hard to think of a better reminder of why foundational science matters.
 
 ![Thumbs up](/stickers/thumbs-up.svg)
 
