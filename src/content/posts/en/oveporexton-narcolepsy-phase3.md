@@ -55,7 +55,7 @@ Takeda and an international team led by Yves Dauvilliers (Montpellier) and Emman
 * **First Light (NCT06470828, N = 168):** Oveporexton 1 mg twice daily (n = 61) vs. 2 mg twice daily (n = 66) vs. placebo (n = 41) [3:3:2]
 * **Radiant Light (NCT06505031, N = 105):** Oveporexton 2 mg twice daily (n = 70) vs. placebo (n = 35) [2:1]
 
-Participants washed out prior narcolepsy medications (median 14 days) and took study doses at 8:00 AM and 11:00 AM daily. Baseline severity was substantial (Epworth Sleepiness Scale ≥11 and ≥4 cataplexy episodes per week). Trial completion reached 93–97%, and **over 95%** of completers rolled directly into the long-term extension study.
+Participants washed out prior narcolepsy medications (median 14 days) and took study doses at 8:00 AM and 11:00 AM daily. Baseline severity was substantial (Epworth Sleepiness Scale ≥11 and ≥4 cataplexy episodes per week). Trial completion reached 93–97%, and **92–100%** of completers across trial arms rolled over into the long-term extension study (because placebo-arm completers also rolled over at high rates, extension enrollment reflects retention rather than evidence of efficacy).
 
 ---
 
