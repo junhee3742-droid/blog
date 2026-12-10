@@ -41,7 +41,7 @@ To use a simple analogy, semaglutide was never expected to act like a garbage tr
 Led by Novo Nordisk and reported by Jeffrey L. Cummings and colleagues in *The Lancet* (2026), **EVOKE** and **EVOKE+** were twin Phase 3 trials built to test that hypothesis rigorously.
 
 - **Enrollment:** **3,808 participants** across 40 countries with biomarker-confirmed **early-stage symptomatic Alzheimer's disease** (mild cognitive impairment or mild dementia).
-- **How the two trials differed:** EVOKE+ intentionally included patients with co-existing **small vessel vascular pathology**, testing the drug in a broader real-world population with overlapping vascular risk.
+- **How the two trials differed:** EVOKE+ permitted enrollment of patients with co-existing **small vessel vascular pathology**, though in practice only **54 of 1,953 EVOKE+ participants (2.8%)** had significant small vessel pathology at baseline.
 - **Regimen:** Once-daily **oral semaglutide (up to 14 mg)** vs. placebo for **104 weeks (2 years)** in a randomized, double-blind design.
 - **Primary endpoint:** Change from baseline in **CDR-SB (Clinical Dementia Rating–Sum of Boxes)** at week 104, where higher scores indicate greater cognitive and functional decline.
 
@@ -102,6 +102,6 @@ EVOKE and EVOKE+ do not mean "GLP-1 biology is irrelevant to the brain." Instead
 
 ## References
 
-- Cummings JL, et al. *Oral semaglutide in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two randomised, double-blind, placebo-controlled, phase 3 trials.* The Lancet, 2026.
-- Novo Nordisk. *EVOKE and EVOKE+ Phase 3 Clinical Trial Readouts (NCT04777396, NCT04777409).*
-- Alzheimer Europe / UK Dementia Research Institute (UK DRI) – EVOKE & EVOKE+ Trial Summaries and Expert Commentaries.
+- [Cummings JL, et al. *Oral semaglutide in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two randomised, double-blind, placebo-controlled, phase 3 trials.* The Lancet, 2026. doi:10.1016/S0140-6736(26)00459-9](https://doi.org/10.1016/S0140-6736(26)00459-9)
+- [PubMed Abstract (PMID 41865758)](https://pubmed.ncbi.nlm.nih.gov/41865758/)
+- ClinicalTrials.gov: [EVOKE (NCT04777396)](https://clinicaltrials.gov/study/NCT04777396) · [EVOKE+ (NCT04777409)](https://clinicaltrials.gov/study/NCT04777409)
