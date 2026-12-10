@@ -33,8 +33,6 @@ draft: true
 
 vercel.com에 들어가서 **Continue with GitHub**를 눌러요. GitHub 계정으로 바로 가입돼서 따로 아이디를 만들 필요가 없어요.
 
-<!-- TODO: Vercel 가입 화면 스크린샷 추가 -->
-
 ### 2. 새 프로젝트 만들기
 
 대시보드에서 **Add New → Project**를 눌러요.
@@ -43,19 +41,13 @@ vercel.com에 들어가서 **Continue with GitHub**를 눌러요. GitHub 계정�
 
 내 GitHub 저장소 목록이 나와요. 블로그 저장소(저는 `blog`) 옆의 **Import**를 눌러요.
 
-<!-- TODO: 저장소 목록과 Import 버튼 스크린샷 추가 -->
-
 ### 4. 설정은 그대로 두고 Deploy
 
 설정 화면이 나오는데, **아무것도 바꾸지 않아도 돼요**. Vercel이 Astro로 만든 사이트라는 걸 자동으로 알아채요. 바로 **Deploy**를 눌러요.
 
-<!-- TODO: Framework가 Astro로 잡혀 있는 설정 화면 스크린샷 추가 -->
-
 ### 5. 완료!
 
 1~2분 정도 기다리면 배포가 끝나고, 사이트 주소가 생겨요. 저는 `blog-ten-sepia-41.vercel.app`이라는 주소를 받았어요. (지금은 아래 "주의할 점" 때문에 다른 곳으로 옮겨서 이 주소는 쓰지 않아요.)
-
-<!-- TODO: 배포 완료 화면 스크린샷 추가 -->
 
 내 컴퓨터 파일로만 보던 블로그가 실제 인터넷 주소로 열리니, 비로소 진짜 웹사이트가 되었다는 실감이 났어요.
 
@@ -68,8 +60,6 @@ vercel.com에 들어가서 **Continue with GitHub**를 눌러요. GitHub 계정�
 그러니까 앞으로 글을 올리는 방법은 이게 전부예요.
 
 > **글 파일을 GitHub에 올린다. 끝.**
-
-<!-- TODO: Vercel 대시보드 Deployments 탭 스크린샷 추가 -->
 
 ## 빌드 오류가 나면?
 
