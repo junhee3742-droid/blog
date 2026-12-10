@@ -1,8 +1,9 @@
 ---
+translationKey: nobel-2026-medicine-optogenetics
 title: "[2026 Nobel Prize in Medicine] How a Pond Alga's 'Eye' Transformed Neuroscience"
-subtitle: "A plain-English guide to optogenetics and controlling neurons with flashes of light"
-description: "The 2026 Nobel Prize in Physiology or Medicine honored optogenetics, the technique of switching neurons on and off with light. Here is how a light-sensing protein from green algae became neuroscience's most transformative tool."
-date: 2026-10-10
+subtitle: A plain-English guide to optogenetics and controlling neurons with flashes of light
+description: The 2026 Nobel Prize in Physiology or Medicine honored optogenetics, the technique of switching neurons on and off with light. Here is how a light-sensing protein from green algae became neuroscience's most transformative tool.
+date: 2026-12-11
 lang: en
 category: science
 tags:
@@ -11,10 +12,9 @@ tags:
   - optogenetics
   - channelrhodopsin
   - neuroscience
-draft: true
+draft: false
 cover: /images/posts/nobel-2026-medicine-cover.jpg
-coverAlt: "Neuroni lighting up under a beam of blue light from green algae"
-translationKey: nobel-2026-medicine-optogenetics
+coverAlt: Neuroni lighting up under a beam of blue light from green algae
 ---
 
 The 2026 Nobel Prize in Physiology or Medicine has been announced, and the spotlight is on **optogenetics**, the technique of turning neurons on and off with light.
