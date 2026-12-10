@@ -5,7 +5,7 @@ date: 2026-10-08
 lang: ko
 category: projects
 tags: [Vercel, 블로그만들기, 바이브코딩, Astro, GitHub]
-draft: true
+draft: false
 ---
 
 블로그 코드는 다 만들었는데, 이걸 어떻게 인터넷에 올리지?
