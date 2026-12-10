@@ -29,7 +29,7 @@ To see what that means, let's start with who won.
 
 | Laureate | Affiliation |
 | --- | --- |
-| Henri B. Kagan (95) | Université Paris-Sud, France |
+| Henri B. Kagan (95) | Université Paris-Saclay (formerly Paris-Sud), France |
 | Kenso Soai (76) | Tokyo University of Science, Japan |
 
 The Nobel Committee honored them **"for the discovery of non-linear effects and autocatalysis in asymmetric organic synthesis."** Sound like a mouthful? Let's unpack it step by step.
@@ -88,7 +88,7 @@ For the first time in a real chemical reaction, a minuscule random tilt amplifie
 ## Why does this matter?
 
 1. **The origin of life:** Even a tiny accidental imbalance on early Earth could have snowballed through reactions like this into the homochiral biochemistry we see today, offering what the Nobel Committee called an answer to a century-old mystery.
-2. **Making better medicines:** Efficiently producing just the desired mirror-image molecule is foundational to modern drug development. As the President of the American Chemical Society remarked, many of today's medicines would not be possible without this chemistry.
+2. **Making better medicines:** Efficiently producing just the desired mirror-image molecule is foundational to modern drug development, because drugs interacting with living systems often require a single mirror-image form for the intended therapeutic effect.
 
 ## Takeaways
 
