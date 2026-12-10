@@ -18,7 +18,7 @@ cover: /images/posts/evoke-semaglutide-cover-text.jpg
 coverAlt: 모눈종이 랩노트 위에서 돋보기를 들고 뇌와 알약 아이콘을 관찰하는 뉴로니 일러스트
 ---
 
-오젬픽과 위고비로 잘 알려진 GLP-1 계열 약물 **세마글루타이드(semaglutide)**가 알츠하이머병의 진행까지 늦출 수 있을지, 지난 몇 년간 신경과학계와 제약업계 모두가 숨을 죽이고 지켜봤어요. 그리고 2026년, 그 결정적인 답을 담은 초대형 임상 3상 **EVOKE와 EVOKE+**의 전체 결과가 *The Lancet*에 공개되었어요.
+오젬픽과 위고비로 잘 알려진 GLP-1 계열 약물 **세마글루타이드**(semaglutide)가 알츠하이머병의 진행까지 늦출 수 있을지, 지난 몇 년간 신경과학계와 제약업계 모두가 숨을 죽이고 지켜봤어요. 그리고 2026년, 그 결정적인 답을 담은 초대형 임상 3상 **EVOKE와 EVOKE+**의 전체 결과가 *The Lancet*에 공개되었어요.
 
 > 결론부터 말하면, 세마글루타이드는 뇌척수액 속 일부 바이오마커와 전신 염증을 낮추는 데는 신호를 보였지만, 2년 동안 환자의 인지 기능 저하를 늦추는 데는 통계적으로 유의한 차이를 만들지 못했어요.
 
@@ -39,7 +39,7 @@ coverAlt: 모눈종이 랩노트 위에서 돋보기를 들고 뇌와 알약 아
 노보 노디스크(Novo Nordisk)가 주도하고 제프리 커밍스(Jeffrey L. Cummings) 연구팀이 *The Lancet*(2026)에 발표한 **EVOKE**와 **EVOKE+**는 이 가설을 검증하기 위한 쌍둥이 임상 3상이에요.
 
 - **참여 규모**: 전 세계 40개국에서 바이오마커로 확진된 **초기 증상성 알츠하이머병 환자 총 3,808명** (경도인지장애 또는 경도 치매 단계)
-- **두 임상의 차이**: EVOKE+에는 뇌 소혈관 병변(small vessel vascular pathology)이 동반된 환자도 포함해, 혈관성 요인이 겹친 실제 환자군까지 폭넓게 검증했어요.
+- **두 임상의 차이**: EVOKE+는 뇌 소혈관 병변(small vessel vascular pathology)이 동반된 환자의 참여를 허용하도록 설계되었어요(다만 실제 등록된 EVOKE+ 참가자 1,953명 중 소혈관 병변이 있었던 비율은 54명, **2.8%**였어요).
 - **투여 방식**: 하루 한 번 복용하는 **경구 세마글루타이드(최대 14 mg)** vs 위약(플라시보)을 **104주(2년)** 동안 무작위·이중맹검으로 비교했어요.
 - **1차 평가지표**: 104주 시점의 **CDR-SB(임상치매척도 합산 점수)** 변화량이에요. 점수가 올라갈수록 인지·일상 기능 저하가 진행되었다는 뜻이에요.
 
@@ -75,7 +75,7 @@ coverAlt: 모눈종이 랩노트 위에서 돋보기를 들고 뇌와 알약 아
 다행히 알츠하이머 환자군에서 예상치 못한 새로운 안전성 문제는 나타나지 않았어요. 기존 당뇨병·비만 임상에서 알려진 프로파일과 거의 같았어요.
 
 - **주요 이상반응(10% 이상)**: 메스꺼움, 설사, 구토 같은 위장관 증상과 식욕 저하, 체중 감소가 가장 흔했어요.
-- **체중 변화**: 104주 동안 세마글루타이드 투여군은 평균 **약 5.8% 체중이 감소**한 반면, 위약군은 **+0.6%**였어요. 고령의 치매 환자에게서는 의도치 않은 체중 감소와 위장관 불편감이 투약 중단이나 용량 감량의 주된 원인이 되었어요.
+- **체중 변화**: 104주 동안 세마글루타이드 투여군은 평균 **약 5.8% 체중이 감소**한 반면, 위약군은 **+0.6%** 수준이었어요. 고령의 치매 환자에게서는 의도치 않은 체중 감소와 위장관 불편감이 투약 중단이나 용량 감량의 주된 원인이 되었어요.
 
 ![뉴로니 주의 스티커](/stickers/caution.svg)
 
@@ -92,13 +92,13 @@ EVOKE와 EVOKE+가 “GLP-1은 뇌에 아무 쓸모가 없다”는 결론을 �
 ![뉴로니 엄지척 스티커](/stickers/thumbs-up.svg)
 
 - **EVOKE·EVOKE+**는 초기 알츠하이머병 환자 3,808명을 대상으로 경구 세마글루타이드(14 mg)를 2년간 검증한 초대형 임상 3상이에요.
-- 전신 염증(hs-CRP)과 뇌척수액의 일부 타우·염증 지표(약 7~10% 감소)에서는 생물학적 신호가 보였지만, **1차 평가지표인 인지·기능 저하(CDR-SB)는 늦추지 못했어요.**
+- 전신 염증(hs-CRP)과 뇌척수액의 일부 타우·염증 지표(약 7~10% 감소)에서는 생물학적 신호가 보였지만, **1차 평가지표인 인지·기능 저하(CDR-SB)는 늦추지 못했어요**.
 - 이 결과는 관찰 연구의 상관관계가 곧바로 임상 3상의 치료 효과로 이어지지 않는다는 냉정한 현실을 보여 주는 동시에, **더 이른 예방 단계에서의 검증과 BBB 투과성이 높은 차세대 약물 설계**라는 다음 방향을 뚜렷하게 가리키고 있어요.
 
 > **안내**: 이 글은 공개된 학술 논문과 임상시험 결과를 바탕으로 작성한 과학·연구 해설이며, 특정 의약품의 효능을 단정하거나 의학적 진단·처방을 대체하지 않습니다. 복용 중인 약물과 관련된 결정은 반드시 담당 의료진과 상의하세요.
 
 ## 참고 자료
 
-- Cummings JL, et al. *Oral semaglutide in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two randomised, double-blind, placebo-controlled, phase 3 trials.* The Lancet, 2026.
-- Novo Nordisk. *EVOKE and EVOKE+ Phase 3 Clinical Trial Readouts (NCT04777396, NCT04777409).*
-- Alzheimer Europe / UK Dementia Research Institute (UK DRI) — EVOKE & EVOKE+ Trial Summaries and Expert Commentaries.
+- [Cummings JL, et al. *Oral semaglutide in early-stage symptomatic Alzheimer's disease (evoke and evoke+): two randomised, double-blind, placebo-controlled, phase 3 trials.* The Lancet, 2026. doi:10.1016/S0140-6736(26)00459-9](https://doi.org/10.1016/S0140-6736(26)00459-9)
+- [PubMed 초록 (PMID 41865758)](https://pubmed.ncbi.nlm.nih.gov/41865758/)
+- ClinicalTrials.gov: [EVOKE (NCT04777396)](https://clinicaltrials.gov/study/NCT04777396) · [EVOKE+ (NCT04777409)](https://clinicaltrials.gov/study/NCT04777409)
