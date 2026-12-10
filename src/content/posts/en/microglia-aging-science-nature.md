@@ -14,7 +14,7 @@ tags:
   - journal-club
 draft: true
 cover: /images/posts/cover_microglia_aging_en.jpg
-coverAlt: "Neuroni lab-notebook illustration of bone-marrow cells crossing the blood-brain barrier to replace microglia between ages 50 and 75"
+coverAlt: "Neuroni lab-notebook illustration of bone-marrow cells crossing the blood-brain barrier to replace microglia in the aging human brain"
 translationKey: microglia-aging-science-nature
 ---
 
@@ -22,7 +22,7 @@ translationKey: microglia-aging-science-nature
 
 Every neuroscience student learns one rule almost on page one of the textbook: **microglia**, the brain's resident immune cells, migrate from the embryonic yolk sac during fetal development and then maintain themselves for life by local self-renewal, completely sealed off from the blood. Mouse lineage-tracing studies backed this up for decades, cementing the view that peripheral immune cells never cross the blood-brain barrier (BBB) to colonize healthy brain parenchyma unless you blast the system with irradiation or a bone marrow transplant.
 
-> Then, in July 2026, two papers published just one week apart in ***Science*** and ***Nature*** overturned that textbook dogma head-on. Using completely independent state-of-the-art methods, both teams proved that even in neurologically healthy humans, **starting around ages 50 to 75, brain microglia undergo a massive generational handover to bone-marrow- and blood-derived cells.**
+> Then, in July 2026, two papers published just one week apart in ***Science*** and ***Nature*** overturned that textbook dogma head-on. Using completely independent state-of-the-art methods, both teams proved that even in neurologically healthy humans, **bone-marrow- and blood-derived cells progressively replace resident brain microglia with age**—with the ***Science*** study further pinpointing a sharp, nonlinear turnover **between ages 50 and 75** in the hippocampus.
 
 Think of it like a fortress guarded for decades by a **native garrison**: as the original defenders wear down in midlife, **outside mercenaries** cross the walls, put on the native uniform, and gradually take over the watch. Let's walk through both papers' experimental designs, core numbers, and the debate where their interpretations collide, just like a lab journal club.
 
@@ -94,7 +94,7 @@ In a real lab meeting, this is where hands shoot up across the room. Reading bot
 *Science* views Micro2's inflammatory 3D genome (*IL15*, MHC-II) as a driver of inflammaging, whereas *Nature* suggests fresh bone-marrow reinforcements may boost amyloid/tau clearance and protect against dementia. Biologically, it is very likely a **double-edged sword**: compared to a quiet young brain, Micro2 looks primed and inflammatory; yet when exhausted resident microglia can no longer clear toxic aggregates, vigorous recruits from the blood may serve as a vital backup defense.
 
 **2. Why did 20 years of mouse studies miss this?**
-The most compelling explanation is **lifespan scale**. Mice live about 2 years, which is short enough for embryonic microglia to sustain themselves locally until death. Humans live 80+ years, and carbon-14 birth-dating suggests human microglia turn over at a median rate of ~28% per year. After decades of division, native microglia may hit a **self-renewal ceiling around ages 50–75**, opening an empty niche that circulating blood monocytes naturally step in to fill.
+The most compelling explanation is **lifespan scale**. Mice live about 2 years, which is short enough for embryonic microglia to sustain themselves locally until death. Humans live 80+ years, and carbon-14 birth-dating suggests human microglia turn over at a median rate of ~28% per year. After decades of division, native microglia may hit a **self-renewal ceiling in mid-to-late life (around ages 50–75 in the *Science* hippocampal cohort)**, opening an empty niche that circulating blood monocytes naturally step in to fill.
 
 **3. Methodological caveats to keep in mind**
 
