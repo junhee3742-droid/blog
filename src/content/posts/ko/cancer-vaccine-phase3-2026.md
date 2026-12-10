@@ -22,7 +22,7 @@ coverAlt: mRNA 백신 주사기를 든 뉴로니와 방패를 든 면역세포�
 
 ![놀람](/stickers/surprised.svg)
 
-환자 한 사람 한 사람을 위해 따로 만드는 신생항원 암백신이 3상에서 성공한 건 이번이 처음이에요. 다만 전체 생존(OS) 추적은 아직 진행 중이고, 규제기관 승인도 남아 있어요. 이번 글에서는 ESMO 2026에서 확인된 구체적인 수치와 아직 남은 과제를 나눠서 정리해 볼게요.
+환자 한 사람 한 사람을 위해 따로 만드는 신생항원 암백신이 3상에서 성공한 건 이번이 처음이에요. 다만 전체 생존(OS) 추적은 아직 진행 중이고, 회사는 규제 당국과 협의하며 2026년 연말까지 미국 FDA 승인 신청을 목표로 하고 있어요. 이번 글에서는 ESMO 2026에서 확인된 구체적인 수치와 아직 남은 과제를 나눠서 정리해 볼게요.
 
 ## 먼저, 암백신이 뭐예요?
 
@@ -57,9 +57,9 @@ coverAlt: mRNA 백신 주사기를 든 뉴로니와 방패를 든 면역세포�
 쉽게 말하면, 수술 뒤 표준 면역항암제 **키트루다만 맞은 환자들보다 백신을 함께 맞은 환자들에게서 암이 재발하거나 사망할 위험이 42% 줄었고**, 2년 시점 무재발 생존율도 **12.2%p**(82.2% vs 70.0%) 높았어요.
 
 ### 안전성 결과
-- **3등급 이상 이상반응:** 병용군 **23.6%** vs 대조군 **20.3%**로 큰 차이가 없었어요.
+- **3등급 이상 이상반응:** 병용군 **23.6%** vs 대조군 **20.3%**로 큰 차이가 없었어요(치료 관련 3~5등급 이상반응은 14.2% vs 13.4%).
 - **mRNA 백신 특유의 흔한 이상반응:** 발열(**52.2%** vs 8.2%), 주사부위 통증(**51.0%** vs 9.5%), 피로(**38.5%** vs 29.7%)가 병용군에서 더 많았어요.
-- **부작용으로 두 약을 모두 중단한 비율:** 병용군 **6.5%** vs 대조군 **5.3%**로 비슷하고 낮았어요.
+- **이상반응으로 인한 투약 중단율:** 시험 약물 중 하나라도 중단한 비율은 병용군 **16.6%** vs 대조군 **9.5%**였고(치료 관련 이상반응 기준 14.0% vs 8.7%), 두 약을 모두 중단한 비율은 **6.5%** vs **5.3%**로 보고됐어요.
 
 ![저울을 든 뉴로니 양쪽으로, 방패만 든 면역세포들과 mRNA 지도까지 든 면역세포들을 비교한 그림](/images/posts/cancer-vaccine-phase3-compare.jpg)
 
@@ -77,7 +77,7 @@ coverAlt: mRNA 백신 주사기를 든 뉴로니와 방패를 든 면역세포�
 ESMO 2026에서 수치가 공개됐지만, 꼭 함께 알아 둬야 할 부분이 남아 있어요.
 
 - **생명을 늘리는지(OS)는 더 지켜봐야 해요.** 중앙 추적 24.6개월 시점의 전체 생존(HR 0.77, *p* = 0.33)은 긍정적 경향을 보였지만 아직 통계적 유의성에는 도달하지 않아 추적 관찰이 계속되고 있어요.
-- **아직 허가 전이에요.** 규제기관 심사 및 승인 절차가 남아 있어요.
+- **아직 허가 신청 전이에요.** 현재 정식 규제기관 심사 단계에 들어간 것은 아니며, 모더나와 MSD는 규제 당국과 협의하면서 2026년 연말까지 미국 FDA 승인 신청 제출을 목표로 하고 있어요.
 - **제조 기간과 비용:** 환자마다 맞춤형으로 제작해 전 세계 진료 현장에 공급할 때 걸리는 시간과 약가도 실제 접근성을 좌우할 핵심 변수예요.
 
 ## 3상 전에는? 2b상 KEYNOTE-942
@@ -128,9 +128,9 @@ FDA가 승인한 치료용 암백신이 이번이 처음은 아니에요. 2010�
 ## 정리하면
 
 1. 개인 맞춤형 mRNA 암백신(인티스메란)이 흑색종 3상(INTerpath-001, ESMO 2026)에서 키트루다 단독 대비 **재발 위험 42% 감소(HR 0.58, *p* < 0.001)**, **원격전이 위험 38% 감소(HR 0.62)**를 입증했어요.
-2. 전체 생존(OS)은 아직 추적 중(HR 0.77, *p* = 0.33)이며, 허가 심사와 제조 기간·약가가 남은 핵심 과제예요.
+2. 전체 생존(OS)은 아직 추적 중(HR 0.77, *p* = 0.33)이며, 연말 목표인 FDA 허가 신청과 제조 기간·약가가 남은 핵심 과제예요.
 3. 같은 흑색종에서도 기성품형 백신(실렘비오)은 아슬아슬하게 실패했어요.
-4. 다음 관전 포인트는 흑색종 허가 심사 결과, 그리고 폐암 3상 결과예요.
+4. 다음 관전 포인트는 연말 목표인 흑색종 FDA 허가 신청 진행 여부, 그리고 폐암 3상 결과예요.
 
 ![좋아요](/stickers/thumbs-up.svg)
 
@@ -140,10 +140,15 @@ FDA가 승인한 치료용 암백신이 이번이 처음은 아니에요. 2010�
 
 참고 자료
 
-- [ESMO Congress 2026 Presidential Symposium: INTerpath-001 Phase 3 Results – ESMO](https://www.esmo.org/)
+- [First positive phase III trial data for an individualised mRNA-based neoantigen therapy – ESMO (2026-10-24)](https://www.esmo.org/insights-by-esmo/all-news/first-positive-phase-iii-trial-data-for-an-individualised-mrna-based-neoantigen-therapy)
+- [Personalised Cancer Vaccine Plus Immunotherapy Reduces Melanoma Recurrence After Surgery – ESMO Press Release (2026-10-24)](https://www.esmo.org/press-releases/personalised-cancer-vaccine-plus-immunotherapy-reduces-melanoma-recurrence-after-surgery)
+- [Merck and Moderna Will Present Results From Landmark Phase 3 INTerpath-001 Trial at ESMO 2026 – Merck (2026-10-22)](https://www.merck.com/news/merck-and-moderna-will-present-results-from-landmark-phase-3-interpath-001-trial-for-intismeran-autogene-plus-keytruda-pembrolizumab-at-esmo-2026-presidential-symposium/)
+- [IR Insights: Recapping the Phase 3 INTerpath-001 Results – Moderna (2026-10-24)](https://www.modernatx.com/recapping-the-phase-three-interpath-results)
+- [Adjuvant Intismeran Autogene Plus Pembrolizumab Improves RFS and DMFS in Melanoma – OncLive (2026-10-24)](https://www.onclive.com/view/adjuvant-intismeran-autogene-plus-pembrolizumab-improves-rfs-and-dmfs-in-melanoma)
+- [INTerpath-001 Data Detail Survival, Subgroup, and Safety Findings in Melanoma – CancerNetwork (2026-10-24)](https://www.cancernetwork.com/view/interpath-001-data-detail-survival-subgroup-and-safety-findings-in-melanoma)
 - [Merck and Moderna Announce Phase 3 INTerpath-001 Trial Met Endpoints of RFS and DMFS – Merck (2026-08-19)](https://www.merck.com/news/merck-and-moderna-announce-phase-3-interpath-001-trial-of-intismeran-autogene-plus-keytruda-met-endpoints-of-recurrence-free-survival-rfs-and-distant-metastasis-free-survival-dmfs-in-patient/)
-- [Recapping Positive Phase 3 Topline Results for Intismeran – Moderna](https://www.modernatx.com/ir-insights-phase-3-intesmeran)
-- [INTerpath-001 Trial Meets Primary and Key Secondary Endpoints – The ASCO Post](https://ascopost.com/news/august-2026/interpath-001-trial-of-mrna-based-individualized-neoantigen-therapy-meets-primary-and-key-secondary-endpoints-in-patients-with-high-risk-resected-melanoma/)
+- [Recapping Positive Phase 3 Topline Results for Intismeran – Moderna (2026-08-19)](https://www.modernatx.com/ir-insights-phase-3-intesmeran)
+- [INTerpath-001 Trial Meets Primary and Key Secondary Endpoints – The ASCO Post (2026-08)](https://ascopost.com/news/august-2026/interpath-001-trial-of-mrna-based-individualized-neoantigen-therapy-meets-primary-and-key-secondary-endpoints-in-patients-with-high-risk-resected-melanoma/)
 - [Weber JS et al. KEYNOTE-942, The Lancet 2024;403:632–44](https://doi.org/10.1016/S0140-6736\(23\)02268-7)
 - [IO Biotech Provides Update Following Pre-BLA Meeting with FDA – IO Biotech (2025-09-29)](https://www.biospace.com/press-releases/io-biotech-provides-update-following-pre-bla-meeting-with-fda)
 - [After Narrow Miss in Phase 3 Study, IO Biotech Ponders Next Steps – AJMC (2025-10-22)](https://www.ajmc.com/view/after-narrow-miss-in-phase-3-study-io-biotech-ponders-next-steps-for-immune-modulatory-off-the-shelf-cancer-vaccine)
