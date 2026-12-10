@@ -24,7 +24,7 @@ Parkinson's disease, marked by tremor and slowed movement, happens because **dop
 
 A study published online October 26, 2026 in *Nature Neuroscience* by researchers at Soochow University in China proposes a striking twist: the culprit may not start inside the neuron itself, but from an **"iron delivery mishap" by neighboring brain immune cells.**
 
-> This post was written directly from the full paper (PDF), preserving all reported statistics and experimental details accurately.
+> **Note:** This post summarizes the published study abstract and publicly available metadata ([PubMed PMID 42934350](https://pubmed.ncbi.nlm.nih.gov/42934350/)).
 
 ## At a glance
 
