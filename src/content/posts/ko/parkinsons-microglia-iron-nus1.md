@@ -1,8 +1,9 @@
 ---
+translationKey: parkinsons-microglia-iron-nus1
 title: '[논문 소개] 파킨슨병, 뇌 면역세포의 "철분 배달 사고"가 신경세포를 죽인다?'
 subtitle: Nature Neuroscience 2026 · 미세아교세포의 NUS1 결핍과 도파민 신경세포의 철 과부하
 description: 파킨슨병 위험 유전자 NUS1이 뇌 면역세포(미세아교세포)에서 부족하면, 철분이 도파민 신경세포로 과하게 넘어가 세포가 죽는다는 쥐·세포 연구를 쉽게 풀었어요. 확인된 것과 아직 모르는 것도 나눠 정리했어요.
-date: 2026-11-03
+date: 2026-12-13
 lang: ko
 category: science
 tags:
@@ -12,10 +13,9 @@ tags:
   - 철분
   - 페롭토시스
   - 신경과학
-draft: true
+draft: false
 cover: /images/posts/parkinsons-nus1-cover.jpg
 coverAlt: NUS1이 없어 어지러운 미세아교세포가 철 택배를 마구 던지고, 녹슬어 가는 도파민 신경세포 집 앞에서 뉴로니가 멈춤 표지판을 든 그림
-translationKey: parkinsons-microglia-iron-nus1
 ---
 
 파킨슨병은 손이 떨리고 움직임이 느려지는 대표적인 퇴행성 뇌질환이에요. 원인은 뇌 깊은 곳 **흑질**(substantia nigra)에 있는 **도파민 신경세포**가 하나둘 사라지기 때문이에요. 그런데 **왜** 하필 이 세포들이 죽는지는 아직 확실히 몰라요.
@@ -39,7 +39,7 @@ translationKey: parkinsons-microglia-iron-nus1
 ## 먼저, 등장인물 소개
 
 **① 도파민 신경세포**
-움직임을 부드럽게 조절하는 도파민을 만드는 세포예요. 파킨슨병에서 사라지는 바로 그 세포예요.
+움직임을 조절하는 도파민을 만드는 세포예요. 파킨슨병에서 사라지는 바로 그 세포예요.
 
 **② 미세아교세포**(microglia)
 뇌 속의 면역세포예요. 평소엔 뇌를 순찰하며 청소하고 지키는 경비원 역할을 해요.
@@ -82,7 +82,7 @@ NgBR이 없는 미세아교세포(쥐와 사람 세포 모두)는 세포 안 단
 
 ![논문 요약 그림: ① 미세아교세포에서 NUS1/NgBR이 사라지고 ② 소포체 스트레스로 PERK→ATF4→NUPR1 신호가 켜져 철을 실은 LCN2를 내보내며 ③ 이 철이 SLC22A17 수용체를 통해 도파민 신경세포로 들어가 ④ 철 과부하와 페롭토시스로 신경세포가 죽는다. 아래에는 LCN2–SLC22A17 억제제와 페롭토시스 억제제가 쥐에서 신경세포 손실을 줄였다는 내용](/images/posts/parkinsons-nus1-graphical-abstract.jpg)
 
-*그림: 논문 초록 내용을 바탕으로 만든 요약 그림이에요(논문 원본 그림 아님).*
+_그림: 논문 초록 내용을 바탕으로 만든 요약 그림이에요(논문 원본 그림 아님)._
 
 ## 막으면 나아질까?
 
@@ -123,7 +123,7 @@ NgBR이 없는 미세아교세포(쥐와 사람 세포 모두)는 세포 안 단
 - **환자 샘플은 한 병원에서만 모았어요.** 논문도 선택 편향 가능성을 한계로 적었어요.
 - **NUS1과 파킨슨병의 관계 자체도 논쟁 중이에요.** 논문 스스로 일부 연구에서는 NUS1 변이와 위험의 연관이 확인되지 않았다고 밝혔어요.
 - **NUS1 변이를 가진 환자는 일부예요.** 이 기전이 NUS1 이상이 없는 대다수 파킨슨병 환자에게도 해당하는지는 더 연구가 필요해요.
-- **"철을 빼면 된다"는 뜻은 아니에요.** 실제로 몸 전체의 철을 빼내는 약(디페리프론)을 초기 파킨슨병 환자에게 쓴 임상시험에서는 오히려 증상이 더 나빠졌어요(FAIRPARK-II, *NEJM* 2022). 논문도 이를 "몸 전체 철을 빼는 치료의 한계"로 언급하며, 이번 연구가 겨냥하는 건 철 전체가 아니라 **특정 세포 사이의 배달 경로**라고 설명해요.
+- **"철을 빼면 된다"는 뜻은 아니에요.** 실제로 몸 전체의 철을 빼내는 약(디페리프론)을 초기 파킨슨병 환자에게 쓴 임상시험에서는 오히려 증상이 더 나빠졌어요(FAIRPARK-II, _NEJM_ 2022). 논문도 이를 "몸 전체 철을 빼는 치료의 한계"로 언급하며, 이번 연구가 겨냥하는 건 철 전체가 아니라 **특정 세포 사이의 배달 경로**라고 설명해요.
 - **약은 아직 실험용 물질이에요.** 리프록스타틴-1 등은 사람 치료제로 승인된 약이 아니에요.
 
 ## 정리하면
@@ -142,6 +142,6 @@ NgBR이 없는 미세아교세포(쥐와 사람 세포 모두)는 세포 안 단
 
 참고 자료
 
-- [Liu L et al. Microglial NUS1 deficiency drives dopaminergic neurodegeneration through intercellular iron dysregulation in Parkinson's disease models. *Nature Neuroscience* (2026). doi:10.1038/s41593-026-02499-3](https://doi.org/10.1038/s41593-026-02499-3)
+- [Liu L et al. Microglial NUS1 deficiency drives dopaminergic neurodegeneration through intercellular iron dysregulation in Parkinson's disease models. _Nature Neuroscience_ (2026). doi:10.1038/s41593-026-02499-3](https://doi.org/10.1038/s41593-026-02499-3)
 - [PubMed 초록 (PMID 42934350)](https://pubmed.ncbi.nlm.nih.gov/42934350/)
-- [Devos D et al. Trial of Deferiprone in Parkinson's Disease (FAIRPARK-II). *N Engl J Med* 2022;387:2045–2055](https://doi.org/10.1056/NEJMoa2209254)
+- [Devos D et al. Trial of Deferiprone in Parkinson's Disease (FAIRPARK-II). _N Engl J Med_ 2022;387:2045–2055](https://doi.org/10.1056/NEJMoa2209254)
