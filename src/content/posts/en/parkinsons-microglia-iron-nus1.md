@@ -1,8 +1,9 @@
 ---
+translationKey: parkinsons-microglia-iron-nus1
 title: "[Paper Spotlight] In Parkinson's Disease, Can an Immune Cell 'Iron Delivery Mishap' Kill Neurons?"
-subtitle: "Nature Neuroscience 2026 · Microglial NUS1 deficiency, LCN2 iron overload, and dopaminergic ferroptosis"
-description: "A breakdown of a 2026 Nature Neuroscience study showing that losing the Parkinson's risk gene NUS1 in microglia triggers iron-loaded LCN2 export and kills dopaminergic neurons via ferroptosis in mice and cell models, plus what remains unproven in humans."
-date: 2026-11-03
+subtitle: Nature Neuroscience 2026 · Microglial NUS1 deficiency, LCN2 iron overload, and dopaminergic ferroptosis
+description: A breakdown of a 2026 Nature Neuroscience study showing that losing the Parkinson's risk gene NUS1 in microglia triggers iron-loaded LCN2 export and kills dopaminergic neurons via ferroptosis in mice and cell models, plus what remains unproven in humans.
+date: 2026-12-15
 lang: en
 category: science
 tags:
@@ -12,10 +13,9 @@ tags:
   - iron
   - ferroptosis
   - neuroscience
-draft: true
+draft: false
 cover: /images/posts/parkinsons-nus1-cover.jpg
-coverAlt: "Neuroni holding a stop sign in front of a rusting dopaminergic neuron while a distressed microglial cell tosses iron packages"
-translationKey: parkinsons-microglia-iron-nus1
+coverAlt: Neuroni holding a stop sign in front of a rusting dopaminergic neuron while a distressed microglial cell tosses iron packages
 ---
 
 Parkinson's disease, marked by tremor and slowed movement, happens because **dopaminergic neurons** in a deep brain region called the **substantia nigra** progressively die off. Yet *why* those specific neurons are so vulnerable remains one of neuroscience's toughest puzzles.
