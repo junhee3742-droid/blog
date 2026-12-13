@@ -1,8 +1,9 @@
 ---
-title: "[Clinical Trial News] Personalized mRNA Cancer Vaccines Finally Clear Phase 3"
-subtitle: "Full ESMO 2026 results from Moderna & MSD's INTerpath-001 melanoma trial, remaining unknowns, and lessons from a near-miss"
-description: "Moderna and MSD's personalized mRNA neoantigen cancer vaccine cut melanoma recurrence risk by 42% (HR 0.58) in the Phase 3 INTerpath-001 trial presented at ESMO 2026. Here are the full numbers, safety profile, and what remains to be proven."
-date: 2026-10-12
+translationKey: cancer-vaccine-phase3-2026
+title: '[Clinical Trial News] Personalized mRNA Cancer Vaccines Finally Clear Phase 3'
+subtitle: Full ESMO 2026 results from Moderna & MSD's INTerpath-001 melanoma trial, remaining unknowns, and lessons from a near-miss
+description: Moderna and MSD's personalized mRNA neoantigen cancer vaccine cut melanoma recurrence risk by 42% (HR 0.58) in the Phase 3 INTerpath-001 trial presented at ESMO 2026. Here are the full numbers, safety profile, and what remains to be proven.
+date: 2026-12-15
 lang: en
 category: science
 tags:
@@ -12,10 +13,9 @@ tags:
   - melanoma
   - immunotherapy
   - new-drugs
-draft: true
+draft: false
 cover: /images/posts/cancer-vaccine-cover.jpg
-coverAlt: "Neuroni holding an mRNA vaccine syringe alongside immune cells facing a startled cancer cell"
-translationKey: cancer-vaccine-phase3-2026
+coverAlt: Neuroni holding an mRNA vaccine syringe alongside immune cells facing a startled cancer cell
 ---
 
 In August 2026, oncology reached a major milestone when Moderna and MSD (Merck in the US) announced that their **individualized mRNA cancer vaccine** met its primary endpoint in a Phase 3 melanoma trial. Two months later, at the **ESMO Congress 2026** Presidential Symposium, the full interim dataset was presented.
