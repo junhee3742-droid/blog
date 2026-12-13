@@ -10,5 +10,36 @@
   <body>
     <!-- Sveltia CMS: 블로그 글을 브라우저에서 쓰고 고치는 관리자 화면. 설정은 같은 폴더의 config.yml -->
     <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+    <script>
+      (function () {
+        const todayStr = () => {
+          const d = new Date();
+          const y = d.getFullYear();
+          const m = String(d.getMonth() + 1).padStart(2, '0');
+          const day = String(d.getDate()).padStart(2, '0');
+          return `${y}-${m}-${day}`;
+        };
+
+        const updateScheduledLabels = () => {
+          const today = todayStr();
+          const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+          let node;
+          while ((node = walker.nextNode())) {
+            const text = node.nodeValue;
+            if (!text || (!text.includes('[발행]') && !text.includes('[Published]'))) continue;
+            const match = text.match(/(\d{4}-\d{2}-\d{2})/);
+            if (match && match[1] > today) {
+              node.nodeValue = text
+                .replace('[발행]', '[예약]')
+                .replace('[Published]', '[Scheduled]');
+            }
+          }
+        };
+
+        const observer = new MutationObserver(updateScheduledLabels);
+        observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+        updateScheduledLabels();
+      })();
+    </script>
   </body>
 </html>
