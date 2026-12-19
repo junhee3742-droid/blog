@@ -1,8 +1,9 @@
 ---
-title: "[Clinical Trial News] Oveporexton (TAK-861) for Narcolepsy Type 1: NEJM Phase 3 Results and Orexin Mechanism Explained"
-subtitle: "Unpacking the First Light and Radiant Light Phase 3 trials, safety profile, and key caveats"
-description: "A neuroscience breakdown of oveporexton (TAK-861), an oral OX2R agonist targeting the root cause of narcolepsy type 1, covering both NEJM 2026 Phase 3 trials (First Light and Radiant Light), side effects, and open questions."
-date: 2026-12-07
+translationKey: oveporexton-narcolepsy-phase3
+title: '[Clinical Trial News] Oveporexton (TAK-861) for Narcolepsy Type 1: NEJM Phase 3 Results and Orexin Mechanism Explained'
+subtitle: Unpacking the First Light and Radiant Light Phase 3 trials, safety profile, and key caveats
+description: A neuroscience breakdown of oveporexton (TAK-861), an oral OX2R agonist targeting the root cause of narcolepsy type 1, covering both NEJM 2026 Phase 3 trials (First Light and Radiant Light), side effects, and open questions.
+date: 2026-12-20
 lang: en
 category: science
 tags:
@@ -14,8 +15,7 @@ tags:
   - nejm
 draft: true
 cover: /images/posts/cover_oveporexton_en.jpg
-coverAlt: "Neuroni lab-notebook illustration representing oveporexton and the orexin wake switch"
-translationKey: oveporexton-narcolepsy-phase3
+coverAlt: Neuroni lab-notebook illustration representing oveporexton and the orexin wake switch
 ---
 
 ![Happy](/stickers/happy.svg)
