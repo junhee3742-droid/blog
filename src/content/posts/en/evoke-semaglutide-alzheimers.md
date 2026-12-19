@@ -1,8 +1,9 @@
 ---
+translationKey: evoke-semaglutide-alzheimers
 title: "[Clinical Trial News] Why Did Semaglutide Fall Short in Phase 3 Alzheimer's Trials?"
-subtitle: "Breaking down the EVOKE and EVOKE+ Phase 3 results, biomarker shifts, and what they mean for neuroscience"
-description: "A neuroscience look at the Phase 3 EVOKE and EVOKE+ trials of oral semaglutide in early Alzheimer's disease, unpacking the numbers, the gap between biomarker changes and clinical outcomes, and what comes next."
-date: 2026-12-08
+subtitle: Breaking down the EVOKE and EVOKE+ Phase 3 results, biomarker shifts, and what they mean for neuroscience
+description: A neuroscience look at the Phase 3 EVOKE and EVOKE+ trials of oral semaglutide in early Alzheimer's disease, unpacking the numbers, the gap between biomarker changes and clinical outcomes, and what comes next.
+date: 2026-12-19
 lang: en
 category: science
 tags:
@@ -14,8 +15,7 @@ tags:
   - biomarkers
 draft: true
 cover: /images/posts/evoke-semaglutide-cover.jpg
-coverAlt: "Neuroni holding a magnifying glass over a brain and pill icon on a lab-notebook grid"
-translationKey: evoke-semaglutide-alzheimers
+coverAlt: Neuroni holding a magnifying glass over a brain and pill icon on a lab-notebook grid
 ---
 
 For the past several years, both the neuroscience community and the pharmaceutical industry have watched one big question closely: could **semaglutide**, the GLP-1 receptor agonist best known as Ozempic and Wegovy, actually slow the progression of Alzheimer's disease? In 2026, the definitive answer arrived in *The Lancet* with the full results of the twin Phase 3 trials, **EVOKE and EVOKE+**.
