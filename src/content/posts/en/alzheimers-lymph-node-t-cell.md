@@ -1,8 +1,8 @@
 ---
 translationKey: 2026-12-13-alzheimers-lymph-node-t-cell
-title: "[Journal Club] Are Alzheimer's-Driving T Cells Trained in Neck Lymph Nodes Outside the Brain? (Nature Neuroscience 2026)"
+title: "[Journal Club] Are Tauopathy-Driving T Cells Trained in Neck Lymph Nodes Outside the Brain? (Nature Neuroscience 2026)"
 subtitle: ''
-description: A journal club breakdown of the Nature Neuroscience (2026) study by David Holtzman's lab showing that peripheral cDC1 dendritic cells in deep cervical lymph nodes prime CD8+ T cells to drive tau-mediated neurodegeneration.
+description: A journal club breakdown of the Nature Neuroscience (2026) study by David Holtzman's lab showing that peripheral cDC1 dendritic cells prime CD8+ T cells to exacerbate tau-mediated neurodegeneration in tauopathy mice.
 date: 2026-12-13
 lang: en
 category: science
@@ -15,18 +15,18 @@ tags:
   - JournalClub
 draft: true
 cover: /images/posts/2026-12-13-alzheimers-lymph-node-t-cell-cover.jpg
-coverAlt: ''
+coverAlt: "Neuroni lab-notebook illustration showing peripheral cDC1 dendritic cells in deep cervical lymph nodes priming CD8+ T cells in tauopathy"
 ---
 
 ![Neuroni greeting](/stickers/happy.svg)
 
-Hi everyone! Welcome back to another journal club note from my neuroscience desk.
+Welcome back to another journal club note from my neuroscience desk.
 
-One of the biggest headaches in developing drugs for Alzheimer's disease is the **blood-brain barrier (BBB)**—a tightly guarded fortress wall that blocks most therapeutics from reaching brain tissue. But what if the immune cells that actively destroy neurons in tau-driven neurodegeneration aren't activated inside the brain at all, and are instead trained **outside the brain, right in the lymph nodes of our neck**?
+One of the biggest hurdles in developing drugs for neurodegenerative diseases is the **blood-brain barrier (BBB)**, a tightly guarded wall that blocks most therapeutics from reaching brain tissue. What if the immune cells that actively destroy neurons in tau-driven neurodegeneration are not activated inside the brain at all, and are instead primed **outside the brain, in the lymph nodes of the neck**?
 
-> **Key Takeaway:** Cellular debris from tau-damaged neurons drains into the **deep cervical lymph nodes (dCLNs)**, where **conventional type 1 dendritic cells (cDC1s)** cross-present CNS antigens to prime **CD8+ T cells**. Blocking this peripheral priming pathway drastically reduced T cell infiltration, brain atrophy, and cognitive decline in mice—even though tau tangles remained in the brain.
+> **Key Takeaway:** In tauopathy mice, peripheral **conventional type 1 dendritic cells (cDC1s)** cross-present antigens to prime **CD8+ T cells**, with injected model-antigen (OVA) experiments suggesting that priming can occur in the **deep cervical lymph nodes (dCLNs)**. Blocking cDC1s or cross-presentation sharply reduced T cell infiltration, brain atrophy, and cognitive decline, even while substantial tau pathology remained in the brain.
 
-In this post, we'll dissect the September 2026 *Nature Neuroscience* paper from Hao Hu, Jason D. Ulrich, and David M. Holtzman's team at Washington University School of Medicine: *"Priming of CD8+ T cells by peripheral dendritic cells exacerbates tau-mediated neurodegeneration."*
+In this post, we dissect the September 2026 *Nature Neuroscience* paper from Hao Hu, Jason D. Ulrich, and David M. Holtzman's team at Washington University School of Medicine: *"Priming of CD8+ T cells by peripheral dendritic cells exacerbates tau-mediated neurodegeneration."*
 
 ---
 
@@ -34,15 +34,15 @@ In this post, we'll dissect the September 2026 *Nature Neuroscience* paper from 
 
 ![Thinking Neuroni](/stickers/thinking.svg)
 
-While amyloid-beta (Aβ) plaques often mark the early stages of Alzheimer's disease, it is the abnormal aggregation of **tau protein** (neurofibrillary tangles) that correlates most closely with neuronal death and cognitive decline.
+While amyloid-beta (Aβ) plaques often mark the early stages of Alzheimer's disease, abnormal aggregation of **tau protein** (neurofibrillary tangles) correlates most closely with neuronal death and cognitive decline.
 
-In a landmark 2023 *Nature* study, the Holtzman lab revealed a surprising twist: in tauopathy brains, resident microglia aren't acting alone. **Cytotoxic CD8+ T cells** from the peripheral blood flood into tau-damaged regions and actively drive neurodegeneration.
+In a landmark 2023 *Nature* study, the Holtzman lab revealed a surprising twist: in tauopathy mouse brains, resident microglia are not acting alone. **Cytotoxic CD8+ T cells** from the peripheral blood flood into tau-damaged regions and actively drive neurodegeneration.
 
 That raised an immediate follow-up question:
 
-**Where—and by whom—are these destructive CD8+ T cells being trained to attack the brain?**
+**Where, and by whom, are these destructive CD8+ T cells being trained to attack the brain?**
 
-Think of it like a castle (the brain) experiencing an internal fire (tau pathology). Suddenly, heavily armed special forces (CD8+ T cells) breach the walls and start damaging healthy residents (neurons). The researchers hypothesized that these troops weren't trained inside the castle, but rather at a **peripheral training camp—the deep cervical lymph nodes in the neck**.
+Think of a castle (the brain) experiencing an internal fire (tau pathology). Suddenly, heavily armed special forces (CD8+ T cells) breach the walls and start damaging residents (neurons). The researchers hypothesized that these troops were not trained inside the castle, but rather at a **peripheral training camp, the deep cervical lymph nodes in the neck**.
 
 ---
 
@@ -58,36 +58,34 @@ To test whether cDC1s drive tau-mediated neurodegeneration, the team used **TE4 
 | :--- | :--- | :--- | :--- |
 | **TE4WT** | P301S Tau + APOE4 (intact cDC1s) | Normal cDC1s & cross-presentation | Baseline tauopathy control (severe T cell infiltration & atrophy) |
 | **TE4Δ+32** | TE4 + *Irf8* +32kb enhancer deletion | **Selective loss of cDC1s** | Tests whether eliminating cDC1s halts T cell priming & neurodegeneration |
-| **TE4 × *Wdfy4* KO** | TE4 + *Wdfy4* knockout | cDC1s present, but **cross-presentation disabled** | Proves antigen cross-presentation specifically—not just cell presence—is required |
+| **TE4 × *Wdfy4* KO** | TE4 + *Wdfy4* knockout | cDC1s present, but **cross-presentation disabled** | Tests whether antigen cross-presentation specifically is required |
 | **E4WT / E4Δ+32** | APOE4 controls without tau | No tau pathology | Controls for baseline effects of cDC1 loss |
 
 What makes this experimental design especially rigorous is the combination of **two independent genetic perturbations** (*Irf8* Δ+32 to ablate cDC1s without wiping out microglia/macrophages, and *Wdfy4* KO to specifically disable cross-presentation), paired with **flow cytometry**, **TCR sequencing** (to track clonal expansion between lymph nodes and the brain), and **MHC-I immunopeptidomics**.
 
 ---
 
-## 3. Core Findings: Tau Tangles Stayed, Yet the Brain Was Protected
+## 3. Core Findings: Blocking Peripheral Cross-Presentation Protected the Brain
 
 ![Surprised Neuroni](/stickers/surprised.svg)
 
-The results were remarkably clear-cut:
-
-### 1) Brain Debris Drains to Neck Lymph Nodes to Prime CD8+ T Cells
-In TE4WT mice, CNS-derived antigens from tau-damaged regions drained into the **deep cervical lymph nodes (dCLNs)**. There, cDC1s cross-presented those antigens to CD8+ T cells, triggering **clonal expansion** and subsequent trafficking of activated T cells into vulnerable brain regions such as the hippocampus and piriform cortex.
+### 1) Evidence Suggesting Antigen Drainage and Priming in Neck Lymph Nodes
+Using injected model-antigen (OVA) tracking experiments, the team showed that brain-derived antigens can drain to the **deep cervical lymph nodes (dCLNs)** and be cross-presented by cDC1s to prime CD8+ T cells, with the authors' abstract carefully phrasing this as **suggesting** peripheral dCLN priming. In TE4WT tauopathy mice, activated CD8+ T cells underwent **clonal expansion** and infiltrated vulnerable brain regions such as the hippocampus and piriform cortex.
 
 ### 2) Blocking cDC1s or Cross-Presentation Halted Neurodegeneration
 In both **TE4Δ+32** (cDC1-deficient) and ***Wdfy4* KO** (cross-presentation-deficient) mice:
-- Peripheral priming and clonal expansion of CD8+ T cells in the dCLNs collapsed.
-- Brain-infiltrating CD8+ T cells dropped sharply.
-- Reactive gliosis (microgliosis and astrogliosis) was markedly reduced.
-- **Hippocampal and piriform cortex atrophy were substantially prevented, and cognitive/behavioral function was preserved.**
+- Peripheral priming and clonal expansion of CD8+ T cells in the dCLNs dropped sharply.
+- Brain-infiltrating CD8+ T cells fell markedly.
+- Reactive gliosis (microgliosis and astrogliosis) was substantially reduced.
+- **Hippocampal and piriform cortex atrophy were largely prevented, and behavioral/cognitive performance was preserved.**
 
-### 3) The Big Twist: Tau Tangle Burden Was Unchanged
-Crucially, **phosphorylated tau and neurofibrillary tangle burden remained largely similar** between TE4WT and cDC1-deficient mice. In other words, tau aggregation alone wasn't sufficient to cause the full wave of neuronal death—it was the **peripheral immune amplification loop** via neck lymph nodes that turned tau pathology into severe neurodegeneration.
+### 3) Nuance on Tau Burden: Modest p-Tau Reduction, Yet Broad Neuroprotection
+Biochemical and histological analyses showed a **slight but statistically significant reduction in phosphorylated tau (p-tau)** in certain fractions when cDC1s were disrupted. Even so, tau pathology was far from cleared; substantial tau burden remained in the brain while neuronal loss and atrophy were dramatically reduced. This suggests that tau aggregation alone does not account for the full wave of neuronal death, and that **peripheral cDC1-mediated CD8+ T cell priming acts as a major amplifier** of tau-driven neurodegeneration.
 
 | Pathway Step | Intact cDC1 (`TE4WT`) | Blocked cDC1 / Cross-Presentation (`TE4Δ+32` / `Wdfy4 KO`) |
 | :--- | :--- | :--- |
-| **Tau Tangles in Brain** | Present | **Still Present (similar burden)** |
-| **dCLN Antigen Cross-Presentation** | Active (cDC1 → CD8+ T cells) | **Blocked** |
+| **Tau Pathology in Brain** | Extensive | **Slightly reduced p-tau in some fractions; substantial pathology still present** |
+| **Peripheral Antigen Cross-Presentation** | Active (cDC1 → CD8+ T cells) | **Blocked** |
 | **Brain CD8+ T Cell Infiltration** | High (clonally expanded) | **Sharply Reduced** |
 | **Reactive Gliosis** | Severe | **Reduced** |
 | **Brain Atrophy & Cognition** | Severe atrophy & decline | **Markedly Protected** |
@@ -99,13 +97,13 @@ Crucially, **phosphorylated tau and neurofibrillary tangle burden remained large
 ![Cautious Neuroni](/stickers/caution.svg)
 
 ### Why This Study Matters
-- **Bypassing the Blood-Brain Barrier:** Because T cell priming happens in peripheral lymph nodes outside the CNS, future therapies targeting this immune axis wouldn't necessarily need to cross the BBB.
-- **Broad Relevance Across Tauopathies:** Beyond Alzheimer's disease (a secondary tauopathy), this mechanism could apply to primary tauopathies such as progressive supranuclear palsy (PSP) and Pick's disease.
+- **Bypassing the Blood-Brain Barrier:** Because T cell priming occurs in peripheral lymphoid organs outside the CNS, future therapies targeting this immune axis would not necessarily need to cross the BBB.
+- **Relevance Across Tauopathies:** Beyond Alzheimer's disease (a secondary tauopathy), this mechanism could apply to primary tauopathies such as progressive supranuclear palsy (PSP) and Pick's disease.
 
 ### Limitations & Caveats to Keep in Mind
-1. **Mouse Model vs. Human Disease:** TE4 mice represent an aggressive genetic tauopathy model. Confirming how strongly the dCLN–cDC1–CD8+ T cell axis operates over decades in sporadic human Alzheimer's disease remains essential.
-2. **Systemic Immune Safety:** cDC1s are vital for **antiviral and antitumor immunity**. Broadly depleting cDC1s or shutting down cross-presentation in humans would carry serious infection and cancer risks. Therapeutic translation will require selectively blocking CNS-specific T cell priming or trafficking into the brain.
-3. **Identifying Exact Target Antigens:** Pinpointing the exact brain peptides recognized by these clonally expanded CD8+ T cells—whether tau itself or other neuronal self-antigens—is an important next step.
+1. **Tauopathy Mouse Model vs. Human Alzheimer's Disease:** TE4 mice represent an aggressive genetic tauopathy model lacking amyloid plaques. Confirming how strongly the dCLN–cDC1–CD8+ T cell axis operates over decades in sporadic human Alzheimer's disease remains essential.
+2. **Model Antigen (OVA) Priming Assay:** Because direct demonstration of cervical lymph node priming relied on an injected model antigen (OVA), definitively identifying the endogenous brain peptides (tau itself or other neuronal self-antigens) driving human T cell expansion remains an important next step.
+3. **Systemic Immune Safety:** cDC1s are vital for **antiviral and antitumor immunity**. Broadly depleting cDC1s or shutting down cross-presentation in humans would carry serious infection and cancer risks. Translation will require selectively blocking CNS-specific T cell priming or trafficking into the brain.
 
 ---
 
@@ -113,9 +111,9 @@ Crucially, **phosphorylated tau and neurofibrillary tangle burden remained large
 
 ![Thumbs-up Neuroni](/stickers/thumbs-up.svg)
 
-- Hu et al. (*Nature Neuroscience*, 2026) demonstrated that **cDC1 dendritic cells in deep cervical lymph nodes** cross-present brain-derived antigens to prime destructive **CD8+ T cells** in tauopathy.
-- Deleting cDC1s (*Irf8* Δ+32) or disabling cross-presentation (*Wdfy4* KO) sharply reduced brain T cell infiltration, gliosis, and neurodegeneration—**even without clearing tau tangles**.
-- While still in preclinical mouse models, this work opens an exciting peripheral therapeutic avenue that sidesteps the blood-brain barrier.
+- Hu et al. (*Nature Neuroscience*, 2026) showed in tauopathy mice that peripheral **cDC1 dendritic cells** cross-present antigens to prime destructive **CD8+ T cells**, with model-antigen experiments suggesting priming in the **deep cervical lymph nodes**.
+- Deleting cDC1s (*Irf8* Δ+32) or disabling cross-presentation (*Wdfy4* KO) sharply reduced brain T cell infiltration, gliosis, and atrophy, even while substantial tau pathology remained (with modest p-tau decreases in select fractions).
+- Although still limited to preclinical tauopathy mice, this work highlights a promising peripheral therapeutic strategy that sidesteps the blood-brain barrier.
 
 > **Disclaimer:** This article is a science communication summary of peer-reviewed preclinical research and does not constitute medical advice, diagnosis, or treatment.
 
@@ -123,6 +121,5 @@ Crucially, **phosphorylated tau and neurofibrillary tangle burden remained large
 
 ## References
 
-- Hu, H., Lin, P. B.-C., Zeng, C., Ulrich, J. D., Holtzman, D. M., et al. (2026). Priming of CD8+ T cells by peripheral dendritic cells exacerbates tau-mediated neurodegeneration. *Nature Neuroscience*, 29(11), 2726–2740. https://doi.org/10.1038/s41593-026-02427-5
-- Washington University School of Medicine in St. Louis Press Release (September 2026).
-- Chen, X., Firulyova, M., Manis, M., et al. (2023). Microglia-mediated T cell infiltration drives neurodegeneration in tauopathy. *Nature*, 615, 668–677.
+- Hu, H., Lin, P. B.-C., Zeng, C., Ulrich, J. D., Holtzman, D. M., et al. (2026). Priming of CD8+ T cells by peripheral dendritic cells exacerbates tau-mediated neurodegeneration. *Nature Neuroscience*, 29(11), 2726–2740. [DOI: 10.1038/s41593-026-02427-5](https://doi.org/10.1038/s41593-026-02427-5)
+- Chen, X., Firulyova, M., Manis, M., et al. (2023). Microglia-mediated T cell infiltration drives neurodegeneration in tauopathy. *Nature*, 615, 668–677. [DOI: 10.1038/s41586-023-05788-0](https://doi.org/10.1038/s41586-023-05788-0)

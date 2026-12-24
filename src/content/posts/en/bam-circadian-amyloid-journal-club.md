@@ -65,7 +65,7 @@ Two control experiments confirmed this rhythm is truly circadian rather than mer
 ## 3. The molecular machinery: *Bmal1* and the CD206 gatekeeper
 
 ### CD206 (*Mrc1*): the essential endocytic receptor
-BAMs accounted for roughly **90%** of all CD206+ cells recovered from healthy adult brain and leptomeninges. Surface CD206 levels on BAMs were significantly higher at ZT0 than ZT12 (*p* = 0.0033). Deleting *Cd206* completely (*Cd206* KO) **abolished BAMs' Aβ-scavenging advantage** over microglia and MDMs (*p* < 0.0001) and cut OVA uptake by **nearly 90%**, without altering BAM numbers or *E. coli* phagocytosis. Even heterozygous mice (*Cd206* ko/wt), which lost ~40% of surface CD206, lost their ZT0-versus-ZT12 rhythmicity altogether (*p* = 0.0380).
+Surface CD206 levels on BAMs were significantly higher at ZT0 than ZT12 (*p* = 0.0033). Deleting *Cd206* completely (*Cd206* KO) **abolished BAMs' Aβ-scavenging advantage** over microglia and MDMs (*p* < 0.0001) and cut fluid-borne OVA uptake by **nearly 90%**, without altering BAM numbers or *E. coli* phagocytosis. Even heterozygous mice (*Cd206* ko/wt), which lost ~40% of surface CD206, lost their ZT0-versus-ZT12 rhythmicity altogether (*p* = 0.0380).
 
 ### *Bmal1* conditional knockout and vascular amyloid pathology
 To turn off the intrinsic clock selectively in BAMs, the authors crossed *Pf4Cre* with *Bmal1* floxed mice (*Pf4ΔBmal1*). *Pf4Cre* recombines in nearly all BAMs and ~25% of monocyte-derived macrophages, while sparing over **98% of microglia**.
